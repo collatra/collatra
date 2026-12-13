@@ -1,0 +1,2822 @@
+{
+ "head": 137301024,
+ "generatedAt": "2026-12-13T19:48:31.978Z",
+ "source": {
+  "morpho": "0x9d53d5e3bd5e8d4cbfa6db1ca238aea02e651010",
+  "stockFactory": "0x4783c67b63de2b358ac5951a7d41f47a38f3c046",
+  "createMarketTopic": "0xac4b2400f169220b0c0afdde7a0b32e775ba727ea1cb30b35f935cdaab8683ac",
+  "deployedTopic": "0xd9b0c6a1c0de228715ad0fa09f3259686ee84f8cc675e03ef7e47a9cdafa76d6",
+  "stockCodehash": "0x6c1fdd40002dcb440c7fff6a84171404d279ccb057803b65826f7546acd65630",
+  "feedsDirectory": "https://reference-data-directory.vercel.app/feeds-robinhood-mainnet.json"
+ },
+ "allMarkets": 914,
+ "markets": [
+  {
+   "id": "0xf4dff250826a86627545e5c6594b3b249db3ad2ec5eed56c02833d2a67acf445",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x280855a5bf983bf005f19992c157007930b3de2a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 1537097,
+   "tx": "0xf66623243d9cb117bd501065e34e750461dd8f4b33ecda0e5154183b10c999e2"
+  },
+  {
+   "id": "0x9ecbc985b58baba5a91bbbb5116f6800537236c16df8dfd7ed51deb167f2a0a7",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x92fd66527192e3e61d4ddd13322aa222de86f9b5",
+   "oracle": "0x7b205ba006ba6269298158a4aeaf89088eeae286",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "915000000000000000",
+   "block": 10874074,
+   "tx": "0x67c0eff0e13648673b65dd3c4b24958c7c7fd03471729abfcb5079c399fee26d"
+  },
+  {
+   "id": "0xc000f9a159a0701664cbebb99dc746f8c456e92fc720e797bd445124704c009d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xeb3a281fd7d4a375f3332805c02b2c84cc2dbec1",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 10874082,
+   "tx": "0x3720cb06b70df7d1678a56f813ead6ddbd7ff9d7dc00302039fad30e83c98799"
+  },
+  {
+   "id": "0x3d487a03ed905fd38ccd80ada05730f3ea7745e7dd51c08fdeb4bb0f45c3c0cb",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0xc2eedbe68687c5e45ea9532a0d5516f2ec78e3b6",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 10874090,
+   "tx": "0x7d41ff9a84040f728728085267070abd0abe0d25436b3167c8f5fd0885be261c"
+  },
+  {
+   "id": "0x123796e4c218eddcb445a8900ee5986dd6439b7d1e91cbcacb1fbfc827e10291",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f",
+   "oracle": "0x637e9531f03cc7f4f0bb256ec791176461f7ae4b",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 10874098,
+   "tx": "0xc04a1a86b36fa0a1f1a579196576818f03b0ff5c9325ea219609183eb450e145"
+  },
+  {
+   "id": "0x8b2af4d69ad861a4099b995b6279aeaf6a905225a0ee889bce424c7faf19b7d9",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x12f190a9f9d7d37a250758b26824b97ce941bf54",
+   "oracle": "0x5480f1c1516c3edcb79c449dccc06c280502f632",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 12357219,
+   "tx": "0xbe837f5ca7089c0dc47e47ed38a32879dc3bec7535f23d65f153c077083319b3"
+  },
+  {
+   "id": "0x66306c087add8907752320b309934abcc354d21626de8115c79df49d9c214edc",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xc5b8a6c5fdf14f9744db1c8595f49e42ce23031a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18052573,
+   "tx": "0x42a4210a8681ac64d0512394190bb4c63e6d8da214f68e6c7ebd98874cb38a2b"
+  },
+  {
+   "id": "0x4edbd2f2f3b33bc5f80ab588def67fab8c10945fc99f855d80ff4bef2c4aa1f0",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f",
+   "oracle": "0xf9d9f865b2fbe53f507e4430ee7319890b61c415",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18052863,
+   "tx": "0x72d059b7483738309ad402fae9a93b02d76c20c790302449750361ed1b3da7fb"
+  },
+  {
+   "id": "0x6d7da35d1e6b24bdd5a67cb0adbe9eb758d20471b849ba25039f06f48182ac49",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x955d3a41140d0409496bd406bbc5d1fda98e0180",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18053154,
+   "tx": "0x7b84f7c93cd5d5f9605c7bec3df0f6074fd0873f7a94c8f3701e4a1dd69b9bbe"
+  },
+  {
+   "id": "0x0d6e009807341aae5d0ccc3fbdc506fce77012603e96aec3fc44785942e7cf65",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0x83b04e51d7db41928475272097cdb5f9bb0a48cf",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18053475,
+   "tx": "0x0015aeb75d2f9168a4a3f30cbaf695e0bc0b9e7098d58f1b88ff78e82ae5ea7a"
+  },
+  {
+   "id": "0x7e6ebfdc58a893a5cddba0fba0483baf4fac2efece627ad50821dbe27d6f9738",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x26ca40dd99e6baf699dadfdf427c2d709c19d92c",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18114882,
+   "tx": "0xd74940ba3806bec761c7bf8995ac3395de3628f40400b38954e74396be4515a5"
+  },
+  {
+   "id": "0x597227ca652ea5e8afb6e4801ecd766a4d6eb9b3b9fafa9127ba88a8b1f19629",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0xe9d89df41f3ed22832cc32fd64e94a145f757315",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 18200075,
+   "tx": "0xaf8f916c8ce7b5c56940e1303d31563ea5c6a4143d43826087f05a49890c5eee"
+  },
+  {
+   "id": "0x50bc39b5722fb5634c436d74c6787f3c125b879e7b73cf9e9ecc01bbb57b8e55",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xe8dab19184f72b5a5a9d51a6c50a1b04b0669ce7",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18584009,
+   "tx": "0x388d258b0a252b6ae4e3bd51ac8a6eab0c1287c7a6ddd578f0cb173592a2eabc"
+  },
+  {
+   "id": "0x315b99abb698487891243a84afd28a5ff56fe02143f203c03edd3f103936bf60",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0x6126e6aec4139c660ab0e467ff392c125e3fdf70",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18584385,
+   "tx": "0x6a65ff64ce457b9990d938999dbf170790eb30239b92b31172d3df796f5e8ba7"
+  },
+  {
+   "id": "0x4979137c23c8fb519cd507adc290944c3c2120e8a3191547531fced28360e9c2",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x1b0e319c6a659f002271b69db8a7df2f911c153e",
+   "oracle": "0x5f35bad049ef7bb69ea1fbbfa210d6b7e2ead00d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18626307,
+   "tx": "0x360c49c78ae7848b1fea854037caececc6fc4c829f27b4207356dce3e41e96a0"
+  },
+  {
+   "id": "0x6b8a1f62d88d1cd1e8de609aef07cafc8226172ba703e57c52c3730350e61df1",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+   "oracle": "0xd60e92007ccdfc767544e8921f4f36bee310f7a1",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18626451,
+   "tx": "0xd76df1873a405faa0d39ad514bd90b1023460351b80c94cd71f7465f691eb7de"
+  },
+  {
+   "id": "0xafc86936af4f7edf083eb2550b8c42311b83c685982742b9271b309a58268855",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
+   "oracle": "0x4191d8f7b29fc68073c2f933a5481192d4a735f3",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 18626597,
+   "tx": "0xec383c647721c04d6ef19d859c63651062bfc2dd7a84136e83505ddbcfcb0471"
+  },
+  {
+   "id": "0x2ab6a14c9f68d4216dcb3b4e6ed607cf82f2e6badfa2bd5618d7f69d012d7fab",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd917b029c761d264c6a312bbbcda868658ef86a6",
+   "oracle": "0x199c58dc69a7f15561ae77c2f26ee1301402b70d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 21754762,
+   "tx": "0x5d5b013fa9a270ebc0cd9d6750620dd46d91a14f7d931dbc5839d1e7502d5638"
+  },
+  {
+   "id": "0xb41b34c5989420ad080e79363a9cfe3e23bec7459fcd2d88029250da370288df",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0xca76875634e0b9759aa6610dc3092e92fcefe46e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 21754878,
+   "tx": "0xf7f02c38d7d45cdd4df392868b9a5748eaedd36e577771e0524b5628097d414e"
+  },
+  {
+   "id": "0x69400cfe81f2ae381b9a9f27076a4d637338379d999e9ffdfbde52f0876312ee",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+   "oracle": "0xf7282cd4277296d41d6fdb80e2fbd73f03881b6c",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 21754990,
+   "tx": "0x475c651f5851ea32fc3b9f31f0ec05f12a269c6564de9dc2988c2617af2065ae"
+  },
+  {
+   "id": "0x4d2075836fd32183b10e5be1b383f6430de859df6d2bd5ec5b859970c4dd14e8",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc",
+   "oracle": "0xcf2fd48e4b5efbff49f46351aa3f25c6301a7961",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 21755101,
+   "tx": "0xa095d6351d738ce0532502b8ae61f0d7a8d64d8346a1524c10076f133c252d40"
+  },
+  {
+   "id": "0x9df4f54a2e46b35bd326cec97dbabc4203fa6c64a8e4182128f277adba8fefaf",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
+   "oracle": "0x8260ca944126c871e5f8e674d143e14139b8d9df",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 21755212,
+   "tx": "0x584ae81c7ca74035511ab117fe6928579143c442258dc981688cfb542e5db6fd"
+  },
+  {
+   "id": "0xb5ba72c0d55c353fa37c0bea104eb117afb2f4934473bcb736d2218ae5686746",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a",
+   "oracle": "0x3b1905b76fa4cff867ba33c6222d227e29f99bcc",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 21755323,
+   "tx": "0x03888f82895276012db1ac398a23c288619b07805ceaf7548b1654dad7977aca"
+  },
+  {
+   "id": "0xda5584635e8b14ea18f674dbe4243365505910fefd8e3aa1ac9bfaac0eba74e8",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681",
+   "oracle": "0x9395486f2f3e9a02929ea4f5587c2e7b05394eee",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 21755476,
+   "tx": "0x358c575fd6ebaa647d65d13ddc3e2383456590c82a6202f4623e8846c0b79a0f"
+  },
+  {
+   "id": "0x7350ef542bf56a7e71f393b49dbce930b360c2ff042fd8af093d6eaedf0ec219",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3",
+   "oracle": "0x5e4132280a04040168cb021bfad0c774371ef3e9",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 21755611,
+   "tx": "0x2aff1ab5bf7fed358a04bff116043732a1e1688c3a52fbad1706098124e27d1a"
+  },
+  {
+   "id": "0x74fece475178af9e06d31fb64f405046a305f8f0abc588782f596d6f261c1fbb",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
+   "oracle": "0xacc181b6ec81b2d444967e4f69254fd436cf17d6",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 21755808,
+   "tx": "0x3723677d7881511f1a56718838a3d282262ae28f2f5e9a5479f976490dfd5438"
+  },
+  {
+   "id": "0xf6f3dbe0a19e948147e79e66502c6b05709d8dfde977fec7db1528fc8f0ebdfa",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x92fd66527192e3e61d4ddd13322aa222de86f9b5",
+   "oracle": "0x3e349d0521e57c32cf1e3be83ec828a3ee42475d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 21756318,
+   "tx": "0x27f11167125fa2cdbcb6510af19beee61ec05f8c2afd32a765347a8d84b76df9"
+  },
+  {
+   "id": "0x3ce44383b860237d3a78a88caf9edcbec36b040d7be2998ef8222eec8719bd48",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xc7b219c58ff4cc70f46ef39cb40a6bcc84155077",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 22808420,
+   "tx": "0xdfe45ea59aad0176a8d593ee712352fea7385e8dca6d9138f90bdbaf2f1ad812"
+  },
+  {
+   "id": "0xd621b5373890ce0be9b20ca17a75c57944e8dbb997172fd61e1ea48af63fad96",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xdb7b3f39178e8b1ce48424047557c023b54f0c64",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 22808465,
+   "tx": "0x1f6525d752b53a78a057ed03803488a8a29586d6ce757fd5f2ce49b4a5ae9060"
+  },
+  {
+   "id": "0x2cedec528cb3c02b27986d8e2e1cefb35d1ee39ceb268f2e0c4e55179224216d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x2d3fc316ef26eb15a48baccc43b1f11026b43165",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 22808502,
+   "tx": "0x2e8b8e98db91dff38dc9823ea1f4c6c3d1b82a5102aa826628c56941675a3834"
+  },
+  {
+   "id": "0xe4f745e6620e169ee2664111e61e448d2e0d58ea0129fd5fb0db940f5e0f801b",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xc5b5e605bf6c8a1371e0cb0e348a0dfde9e0c889",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 22808538,
+   "tx": "0x0b004076d92608775b1b048af427e0842c92632989c137135100c40cd650d19e"
+  },
+  {
+   "id": "0x325fc8e0610ad5403445c01009e6ab488082a24d61c1dfbd4b8f55184a2eb228",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x436e106a92d6386c0e0da44eb55ede09feeee4ff",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 22808582,
+   "tx": "0xbd3fc898845eb4fbb108e4ce699fb469047499c18434c11a5b2050fd29579704"
+  },
+  {
+   "id": "0xba2956531697f0c0b0b9db7b2d3148581ae69610c136287ba84bf519621a22dd",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xf6b30ac053bc52f185eac143ac357730b2d40939",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 24443591,
+   "tx": "0x0e0f2a3bb27ba7c3ddf6930b82a8db8ee4a39958912d6212398fedd6e3df465a"
+  },
+  {
+   "id": "0x01ab931866f6753d9246d451284c03d2b9cdf7f351120bc2e79045941777e7aa",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xd209b6d73f7c1d196f768f419f500161ebd437e6",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 24443591,
+   "tx": "0x3e62efaedcb8d38a18afba646502b6130bacaa8645f1501e3a994cf4113f4dcb"
+  },
+  {
+   "id": "0xc6a3f6238a3ac2db25af6a392ba974087717bc837e00dc7177172999b85afd5f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x6f7f7d6729a07ac1b88ad89d5980d715cdbefc5c",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 24443591,
+   "tx": "0x8fa1f32467a0b05af273fba1a389c38f150f93eeb846ebcd82e09b7d32c3c67c"
+  },
+  {
+   "id": "0xc78a7b86f102a8a5ead69355beecaa20f726de9530c6fe193429bd4ee29300f6",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xacb27de3bd18fe20ce36fa498c142f4f354338b9",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 24443593,
+   "tx": "0x2932b37a1ec29eaabc00ffc27d0de490c60af6e38cab9dfa9d1deca6a4aeba28"
+  },
+  {
+   "id": "0x4804ceda06fea535ce9a60253410b41cbcf76fa5e07997488c6e2089c8c68477",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x48004cca6b10c05e5d3a8510c67e103cad57efa9",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 24443596,
+   "tx": "0x0abcddfa78f58bd6e56a13f687a0a9409ce3c19a02d485ae8651aeb36589eb21"
+  },
+  {
+   "id": "0xee04847a312224d551d2267bb5c2c2695777af5fd1f05347bdcca397e8f54336",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xb0992820e760d836549ba69bc7598b4af75dee03",
+   "oracle": "0x2fffd1c00d79709354900992296349071816ea51",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 25844859,
+   "tx": "0x1830b105127f04860aead51e5c4fe5d9ad3b39da5c22af807f29405aac982242"
+  },
+  {
+   "id": "0x508b47fb12dbb8747644d4436aae65489b5f2819936adefc8a591323f64a5b01",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x6330d8c3178a418788df01a47479c0ce7ccf450b",
+   "oracle": "0x05dd0593082aea1f5fbbe560d0a6a4d52451e980",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 28388343,
+   "tx": "0x9f8616b2254f8b33591590941e226ecb568918c078f3fb11e3ffa3659a5197f4"
+  },
+  {
+   "id": "0x243ac165f79a75a0590d2e994ffa9e260b70292fd1ca134ace95f3640895b19f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa",
+   "oracle": "0x11dcf9212643a89e3137c1d35c0b7eb28a96b08b",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 31556424,
+   "tx": "0x7f927f1a968bdaff0351ad2a245fea11ef3cc0c0a92b1eedf5da7e57f55efd13"
+  },
+  {
+   "id": "0x01baec96478004fc7b74c8dfe38abef8d716fea59ffd481b6ec74db915d3bc80",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xec262a75e413fafd0df80480274532c79d42da09",
+   "oracle": "0x64fce7f7526f6e4e38d5d69ffa2d7ee89462b4de",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 31981645,
+   "tx": "0x214c08d60162754e38d3d96ecb10ec42b7c99e91eb1201a1a18e6b1f9b4d4c43"
+  },
+  {
+   "id": "0xb74600c27a3424eac0a9288f539d5165a125a5102d08b5313c303e29c0eaf8bf",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x91b93178448d0769163ec59ba7b01566013b45d4",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 32350110,
+   "tx": "0x0762c72758bad1ccd30a22c33be157fdee5ce869207a895e662928eafba90cce"
+  },
+  {
+   "id": "0xc40e93b78f25c887d184c4f5c8797db157752f79948a6a51d747147a22531e9b",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xe22f21ec30d5725446c3b6f645e3e46fcb4ba526",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 32350226,
+   "tx": "0xb331f8016d4205ad823a0fec58cace79ac9ae1d98b30d5beea288584d5a84212"
+  },
+  {
+   "id": "0x63c71d3a1afd71c674be55f07a27ad783edf20d63372111ae5b2e7162963b7ac",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xbe230340e497e87b546f334711d8aaf82e48b853",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 32350325,
+   "tx": "0x9b3d7b58e5ca7bfc15dcd86dd6c7d51794e09d329131cad215c24a821af6b7fb"
+  },
+  {
+   "id": "0x686fdee2de161b1abd777e14ca5f5b37e9267e083ee5d6ad2c31dedee27bc95d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x1c958b4c2d3539241e5b0868d274305eb8ed0241",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 32350425,
+   "tx": "0x58ea10d9879f946927005a4d215efd58b530dbfdb3b76ddd058d75359b602a6f"
+  },
+  {
+   "id": "0x90cfa614aa677da7d08655f5efd6dbb6e1ab75349a9fb6e8385c6673c1e1a42d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x004c9a862edbc066643d4c8944e5c54bd0952420",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 32350528,
+   "tx": "0x69baf924629d25b54d47da8e4b78f351014eef1f023cac19817628371236958f"
+  },
+  {
+   "id": "0xf0959f62e748938cf260ca6fe7cb21a412e0a6643913460f4a6770c3f4b90af6",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5",
+   "oracle": "0x5407188617476660ff02833608c88c20394e52e1",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 32470546,
+   "tx": "0x44080136269f09646a5fdf31a19e105f18596bd32d377ad4d87735a767974471"
+  },
+  {
+   "id": "0xbe881499e682850931951c998e76cfbf38c7979b1beeae7cbbb97a39b3336a07",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x47f93d52cbec7c6d2cfc080e154002370a60daea",
+   "oracle": "0x3c1687628c310e4e46939218ce8e73168dc176d2",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 32900349,
+   "tx": "0x60e9ac6c521bb8e1cdc55d63afabf3e58ca45dfcf98250ae76b3533c9cc33785"
+  },
+  {
+   "id": "0xdd578ca54b4ef6a7827c6e9fc06905699a577f6e2f00712853d8aab13383bc38",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xad25ac6c84d497db898fa1e8387bf6af3532a1c4",
+   "oracle": "0x1858735689deb5c9a0a05f5643a0807caef5a1f1",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 34596986,
+   "tx": "0x6d3b1443f6f737ed1a8219ff6605f88e157ffef7dd3385df846aa9249a19ec8d"
+  },
+  {
+   "id": "0xd8b502d5c43f6e5cfff7f938c7ef18e684f114fb5b362611981144397e5d5aef",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x941ae714ec6d8130c7b75d67160ca08f1e7d11dd",
+   "oracle": "0x9ba289ed9eae000be5e98ee694af96a16adeb82c",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 35264086,
+   "tx": "0x93106ca6f1c077b8885efe74bedc1adb61976bd1918a7e2efa8174f67a791e64"
+  },
+  {
+   "id": "0xc85eb4a69283ad402fbbb96e160416f2015e1ed2cb65484b1a905a5fc117f1d7",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x558378e000d634a36593e338ebacdd6207640efe",
+   "oracle": "0xf9ef3b4911c5061582ad0500bf23f581d2085057",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 36358917,
+   "tx": "0x50cc1dbc52828743032b14252d5f1a59d51b24c4f4e37cda0a06d0c3a165a1fb"
+  },
+  {
+   "id": "0x003390b057d753bd839981a0d45f9a567aa0b0ed6373fd42e951eac8ee86c2ba",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x284358abc07f9359f19f4b5b4ac91901be2597ba",
+   "oracle": "0x4b3b07252e35635501c69118f97b4af81c0dcb12",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 37161198,
+   "tx": "0x9f2c15866f84f55ad2ac1ae733d3bdfbdd8df00710179439f2649c3bea2224a7"
+  },
+  {
+   "id": "0x30a2a5f1a098b23ed91eadc4529a8d1c967f2cdc2e40a709f3a5992004b01ac0",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xa88e71306db8f5d8ccb8ebcc95f8033caef8f7a2",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 39456051,
+   "tx": "0xad4fa5bcf9ba69f67aea4c8c1efa1daf416605f7cf822da32822244649d6eb06"
+  },
+  {
+   "id": "0x14973a168cf6c6b1148309f5d567c255b292863ffe9cca59f4284e1426636f00",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x3b14c39e89d60d627b42a1a4ca45b5bb45fc12e2",
+   "oracle": "0xa78636e5e8718ce1543a426714d1afd3281d7122",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 40055396,
+   "tx": "0xdcefe9e05254e030ca24d109d963ae6feb0dcdd741c4ec14369792480cc9a98e"
+  },
+  {
+   "id": "0xd780a699a2022b90fd14e89b61523e6b6b6fdd3833158fcb701b878a5902255f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x5df8d763c1ffb2dda49ffa3ca7906a24b8797eac",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 40894247,
+   "tx": "0x3d699a2348e70ad9d1f420474b82dc402c3a0d434944c51bb694b991114a0647"
+  },
+  {
+   "id": "0x90b439eeec826e243629556331f016ad85cb3addf558c0bff76f3a52b3266545",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0x11de06b53f9b976e21384e9b374086aec7b7e585",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 40894255,
+   "tx": "0xa719737ca97227382d886196abcffaebd79f4af181bdab69bb8cedab406edf26"
+  },
+  {
+   "id": "0xe3813a231ef3c073d21615ab0a8788ebfae23e95e7e5571880c7619d5b05f404",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xff1d77a191a338674ccf17af48f7f9384587e457",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 40894298,
+   "tx": "0x2937589b78ec72371fe60b56068af73a069934187958d425c53fa08224e5f948"
+  },
+  {
+   "id": "0x188ae84afe56b1da5fd161ff6ff879a321d8bb1598dfafc8a74e3f20a8977ee6",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0xf6880f7080d77641ffe40a776c0d41ca0393e217",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 40894323,
+   "tx": "0xd25fae5190cc4eadeeab2cc569b3485fef3074ad8190ca325a4d4f6fcdb9db53"
+  },
+  {
+   "id": "0x173aa178280d8df45242d82a6ed72c8a3e8dc494ab5264045bd986146ab5e613",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0xcdae1cf00bc20139d98da6b7d1decd8f44a634f8",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 40894349,
+   "tx": "0xd8bbfe8d3a7a123cec5709c4394a143f0470060c8111074c9f07e43878281cd2"
+  },
+  {
+   "id": "0xf049167e6bf18a1b41b8e2acefcf7bc9b13ea013d8d65c7fbc7cbaeb3fe9b4e2",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x9d9c6684f596f66a64c030b93a886d51fd4d7931",
+   "oracle": "0xad95efbcf91af709a7bf8cb6ee5f99f4547187f8",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 40922858,
+   "tx": "0xc530f01bf62f6d098fa7f3cb70d0c18005d85b9b8de601ad3a5524000dabc464"
+  },
+  {
+   "id": "0x8114b65dfc5e64222103e5588de261eca9defd25f47ea4ae2f91d49fe4fa2993",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xcbb95bbf36099d34da091dc6fa6f49efa257cee3",
+   "oracle": "0xfa145629c815491f8f0d4c0c97abd0445b9e72f2",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 41801966,
+   "tx": "0x83bd1865203a0a78c14d6cca18140f201d5992da4edfbd2bf7b36ecb30fc493c"
+  },
+  {
+   "id": "0x96d3d5f9bc842e4c8a935c5628abd02fb0e10115560c35a9add768781434f471",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3",
+   "oracle": "0xfc7dad09c0893d7359b946fefffede5a56c2f258",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 42541644,
+   "tx": "0x0d3c7d40edfa92124fdf9ec79c64722e9e7e48fb77eaa56df453cd297bc20e6f"
+  },
+  {
+   "id": "0x1b3555f7c1273688f01ae82da7dc8e508e6a7841ec0038dbb15767154a277b86",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x7f0abef0c07280f82c6a08ead09ded6bae2c13fc",
+   "oracle": "0xd119e96d5ad358713b94d8177391eb5b5b6b1f43",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 43575558,
+   "tx": "0x2f6f328704e5e061b358fade3970b92361b878b3ba64c7caa73dafb8ee3416f3"
+  },
+  {
+   "id": "0x4e92b336ecad6c842be20ae2ae27b28b3cf5ced6c5388a808167c03a8d75fdf8",
+   "loanToken": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xf201793d39bafb38778a8a575e56a292f9aaaf84",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 43777081,
+   "tx": "0xa861602635c6459372c8bafcf03c0d78389f0f810c6d1b8d3f3c8e001eea8e6b"
+  },
+  {
+   "id": "0x141c2b1d2bbecf7f8a76563307d7e5bf586457e873c3d97c4bb1502e57b77952",
+   "loanToken": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x63c3ab00b12a7581af3ee8410e161650fbbb7829",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 43777219,
+   "tx": "0x1213eec20d5e31e5da39c4f82434dd7ade1415e56e59545be310cd563780874a"
+  },
+  {
+   "id": "0x6c12c02536aa27831f713d658b59f74e149cc62b48528cb74455e79fab32f772",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc9a981fee1f9dec688bb123ccdecc63d0debfc4e",
+   "oracle": "0x8cfe192c6f79ab3d32c48ed97b5aa2ba6fd3969a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 44820714,
+   "tx": "0x70e1eb3d871ad97602c45d2017b200ae4aa6909784ae9dec2a0cbbd68ddfd4df"
+  },
+  {
+   "id": "0x298e8ff9b31f22be90507bc61b55e66ab93e78b55a60593035e309ed93137cb8",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x05b37fb53a299a1b874a619e1c4c404d52c36f4c",
+   "oracle": "0xb597b9dacfd878d4af432c95a86ba73e1b0c9e42",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 45544667,
+   "tx": "0xfbf32991b0445819c7665a65d74508917c63d0ba1bd6b2b2e6e3920b47207a58"
+  },
+  {
+   "id": "0x21539fb91cac5c218508f89d6bd946eabaeed3b4ff185e802bbb73c2f77c25de",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x94d7d2f6790c676a2d3133b4d7dd689526b7c4e5",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 45975493,
+   "tx": "0xe1f15cdbd1c017fe592c1b3064ad7900b34ad4bc8df9fc048c8702e9714c08a9"
+  },
+  {
+   "id": "0x077088f9ae5f5c1d35439ee68f4bdbb176368a1a73fd4c8cb8e004143d0c5c30",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0x3697e6e149b8f080a753d3f624600a3a3c9cc72c",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 45975493,
+   "tx": "0x40fc09f2f2fb1d8e7849f4a55448265908acce276ab752fa9619ef19139a2733"
+  },
+  {
+   "id": "0x6641d1333a00edf42f79b931554f1c81971656f18d881245f9547b471d5a49fb",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xce96f48ee4404f06174e46f0d2020d2bc5d705c2",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 45975493,
+   "tx": "0xdf5dc42343329fae60a679c5f4e5cd4dd5a2bee835a1ba4cbfb3b6e50a639e5b"
+  },
+  {
+   "id": "0xfb89cd660644af485ed5eb7dc4fe20623a7934537258c95635ac9a3a87d787fd",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0xe8598bc02719c5b00133329743051d739b0321ae",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 45975493,
+   "tx": "0x6d44173ecccbe4452535afc6f2f5a25bd8a3bc25c199cb3b0188ab4a85bf6d87"
+  },
+  {
+   "id": "0xfa83733bf91efe91c9ef2ff56ab4ff6dcd3ef7c90e55f20ae7e88070e0b84634",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x1440704059616f3aa4a6087b1b52fdb87183d20e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 45975493,
+   "tx": "0x613404a2f106f0694e21e8b630a31b8c083f0a2b65752369f5b17d45bf34cdd4"
+  },
+  {
+   "id": "0xb33399a677e1a21152fa9969f02c57a7a342e692ec45608a3fa0d3d92519c343",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4ea005168d7f09a7a0ba9d1def21a479950e44c2",
+   "oracle": "0x8ae493639ac8f09bf7150fa9495c54cfc5e17ddc",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 47325904,
+   "tx": "0x5905cea7b902e416041658dbf4aaee6145b74e2707cc71f4147a6edfb2e8793a"
+  },
+  {
+   "id": "0x3be7fe1b6b439cfeb737d9921e9b83c92095a23a4f50aeee0d6d04f44446170f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x1d11f0496982706c5e14a514d4e79f2e6bde4516",
+   "oracle": "0x1865f6ea327a0d5fc6a5d83e8cc56315fee500c9",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 47326147,
+   "tx": "0x16801ce6cf0d7a22f76d4402422760d09c3bb0c0dcad0d5b36013738eeb1710a"
+  },
+  {
+   "id": "0x0066bc47b87597993af0bca6f526175c0abae011b764d4bf12a3def45e1f4e78",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe0444ef8bf4ed74f74fd73686e2ddf4c1c5591e8",
+   "oracle": "0x6f45c84ebb7f15f6dc2258dab1716f2a6b0a4d41",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 48245677,
+   "tx": "0xfed89f0f5d66a4cd66bbe385425334d4d480336d0586100b113a0749c02b108b"
+  },
+  {
+   "id": "0x8338aed363a309039b2f271a83558831e7e445f2d13c6e72c576ec0b8a969415",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xf0c4bf4c582cb3836e98394b1d4e7b7281101be8",
+   "oracle": "0xa10c3468c4e70531ecc29cf78eb59f687c2a536a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 48245774,
+   "tx": "0xdfd1286d3358bf7dc103d873bf8e314aa07ca86f78428ecdd5d74e7132eb8830"
+  },
+  {
+   "id": "0x6749bf5af75108ebd1c260dd4d65c22d1693fc696ee056417d82e35775aff79f",
+   "loanToken": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+   "collateralToken": "0xe0444ef8bf4ed74f74fd73686e2ddf4c1c5591e8",
+   "oracle": "0x7fbe762306ff9123ffa487a4312c81c8e50ce5ba",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 48273862,
+   "tx": "0x9963ea2cac7fdcc2f159d9bd51701424f259eb3e5209d79d2c0ef746e3662329"
+  },
+  {
+   "id": "0xec0a2c1ca7e93430bb579c46966353ddadb7322c96c35bfc5438283545bcdadf",
+   "loanToken": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+   "collateralToken": "0xf0c4bf4c582cb3836e98394b1d4e7b7281101be8",
+   "oracle": "0x8c1589bd89686c4ee1b21ddeb2ec53206a649d2e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 48273930,
+   "tx": "0xd237ea44276bb3c148bd4b7a1b9327d70e5443bb1fc8b12f47e101dd7858ef9d"
+  },
+  {
+   "id": "0xe8d9b45cdbedc4401a3145be7726c9f72b715e03c5399c961439f11636ee9fb6",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x43b07d15ce533bec5476d70c22a78a1b2b662155",
+   "oracle": "0xf45216bdca51522b1ffd1e07fe94e14c03e180c2",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 49469203,
+   "tx": "0x35b3efd373283eb85259a8ab242c86172d994ebe12bc1312c2f37f0b85c9e073"
+  },
+  {
+   "id": "0x46eea143d473cdb8587505f8886dad452037f285f7729a7763e8c233c63b2e8e",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xb1bf26c1d20ff267a4f93550d1e0d06ac40a114b",
+   "oracle": "0x1a9484898b4f9697dca3cbcedee598aabc142a1e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 49469453,
+   "tx": "0xe9462b8ce0d431b814a2c23aa23a04622442bb6fc9a3e6224b0d9a934a2b348b"
+  },
+  {
+   "id": "0xbe3a53552a5600381ca1d858cc425a2601becbd77c43c753698890a22adbbb0d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xcf29960266420a42f12061699ec2dabd7eea8d6e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 50134057,
+   "tx": "0xab0010724631e7ab659dcb25fd841de824a522119d9362b8da7e018e08ed31cd"
+  },
+  {
+   "id": "0x3b788195cc0f5eb987e14d91d9b8875cf742c55faf9822ae25701f71a3ed7133",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0x4f6185269ebcad4cfa0371d63b29d923956e60ac",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53089335,
+   "tx": "0xe325699cf691797bccc446a9f235f59f637cda45fbacf631cd77533abe599d9d"
+  },
+  {
+   "id": "0xf54d700dd3fe889872bfc868788de849e8a5b1adfd73bb3d983c8e264e970604",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xfa6e814ab26b459c909f86c9650d433d5330b86d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53344156,
+   "tx": "0xffa92b89450b9379787c0008230f0de6b890b86147b84acd5df391d62b5f61b1"
+  },
+  {
+   "id": "0xb6befab1632196d5c55ccf320cca0e56f6331548ace2bd8ae11b5130d7db52c5",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0x10ac7506227bd990c898b9bf59afaf0e04e1568b",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 53344246,
+   "tx": "0x829770e56a2d333270103a6c009fe232356a74f566b276334ea87c28195503ef"
+  },
+  {
+   "id": "0x34e22aabcc39112dafb870cd7626a3d7f6ebdfbb3436eba34c23e4f26604b783",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xa6aaebae5833776dad374dbb4a3cabb9f2a39c22",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 53344334,
+   "tx": "0x75c4eb8dd7a139d2c61b8530f529bdbb0539dc980889db63f16b0a81268d8eec"
+  },
+  {
+   "id": "0x5aa5f8658d66626c3640fee26fa655c66116e9626fb3ebfdd83da00772161b91",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0xeb247f0ab23fbfa2409e4997fd2e521c63b7a0dc",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53344420,
+   "tx": "0xd3e333ccc06a9c579a2801fa44b59999346d4290f3373363c196339c7f102001"
+  },
+  {
+   "id": "0x3a102899ece6ef59195b5621897486f074ad98db36e8fabbec50195b0760ab86",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
+   "oracle": "0xc4e6f466e9e69334cc9a32e120d42ae9a21ca4e4",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53344502,
+   "tx": "0x53373d0b7d59a8aba62ad3feb686a23c4e1b393f6be34aaa28fc75f8cf49035f"
+  },
+  {
+   "id": "0x29bb3cb1a28dd968ef42292f3817b702e3400f8d877e76af1c1bbadaa7021f37",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x1b0e319c6a659f002271b69db8a7df2f911c153e",
+   "oracle": "0x2599449f32d6845789fae5a6fd646971ae0d18b9",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53344588,
+   "tx": "0xcdaa74ebdb99e950b65a8fc214933d8dffcbbb81a89bba9865b96c63345f2b0c"
+  },
+  {
+   "id": "0x48524bc435f468489472b207d60557c7637a241d4ba971a6c9cca5468c8e5d61",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0x244c80f271952d2cb5f005bee56dde0dfea6de50",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53344677,
+   "tx": "0xd5cb8d7a2fd2690b5a4ecc69394ce772474b086bbd83d1e32fdc73e498f584b7"
+  },
+  {
+   "id": "0x6278621c30bb6006fa661cb9354ccf3fc40261eacb30f6a9278e9e6506acb07e",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5",
+   "oracle": "0x721314bf05e4736ff21a9f6be83f47dff3ef95f8",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53344783,
+   "tx": "0xfa592a21fb613d313b6ac38c752513527bab31ec815c1905a9021fba20933ac3"
+  },
+  {
+   "id": "0x6ec35438fc89648e0d269863633189aca4426e89e05565b9111a7e69643c5b1d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+   "oracle": "0xa563885f7de7757a6a1451729fe23e51196232c7",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53344880,
+   "tx": "0x1169aa2184fcac3b60f3a6dc734109e72c6a80b71596ecc65ba3133f3c610c0b"
+  },
+  {
+   "id": "0x43c51f6ff44ab406ab9c97cb5512c881f4a7498209f94bbcfd874d8f97fad79d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xccee82fe024c36fa15e1005ede3e9e4787e23d09",
+   "oracle": "0xb8909cc168ff3fc4483027cc21219166fa610317",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53368803,
+   "tx": "0x4131886f953fd9a3ff85c45ad7f0f0765d5863684a2f4f6ba6324b3f3f3182d4"
+  },
+  {
+   "id": "0xe6284cf12d0603aee18ff5ab412e262cf99f120e967579111d7a51f37f276f54",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x5e81213613b6b86eab4c6c50d718d34359459786",
+   "oracle": "0x7d8d501dd8d7b0b4e8707df134146a702a5cd5de",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 53373996,
+   "tx": "0x62aebb5d66e993a89ebaa85ea85610cb671b70fcdb357910b9bfa4af7b764381"
+  },
+  {
+   "id": "0x639f19732ce4cd54b9f3509f3acee6e8d5d20ff5e75b7c94c20808f48196d826",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xb5736a58ce6370dad1888d8996cf64a22e622bb8",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54453980,
+   "tx": "0x8686f87beb0f8cd495f59666f49cf92d722895d2687bef6cc69e3377f99499df"
+  },
+  {
+   "id": "0xf95832e36d9d8baf35eb78ce80cbed92d20198ba639659b3f9a2ab00ced0a0c1",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0x1bb6b9792e9852cb7bfeb14a5951394d07817b7d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54454039,
+   "tx": "0x14ae88bb02485071fc242b321eaec9bd9adfd91b907e0d81f6a4af7e00930e6e"
+  },
+  {
+   "id": "0x349f46c4c49ff76074e27a21fe49fd86511b06c764a6d46589ced02a40dc40d2",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xb5034a0167655415ca08eb255f3b6c7e47c72ed2",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54573451,
+   "tx": "0xc9e56c43375b307a14f9b69f14c7fe0c515414a435dd278b7e4bc381218b6bba"
+  },
+  {
+   "id": "0xf7e15b56bbb99e7b600032a4285e34b59953cbc42361367407f3c5966fd54478",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x621f64e2cb5ab5367b6da286c3c126c6d7f5612f",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54573468,
+   "tx": "0x43d65bc710354d77f38d945640a13b67b34b53d2429cc8982cd6473391d2395c"
+  },
+  {
+   "id": "0xf9566d437f9ad34df3084aea5866d2765d5afb519b619ec3b9b2c2c4c1221bc8",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xccee82fe024c36fa15e1005ede3e9e4787e23d09",
+   "oracle": "0x13ed9699e98b15a1aea6b09b043b29d3c89457cd",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 54573484,
+   "tx": "0x65b78b77eb50f61dda61fa1b30b9d37c584dcc584defd223ff8e79419bba6640"
+  },
+  {
+   "id": "0xba5b95d86b3220d2ac264d30575e53d647472629d8febc117f4155666961b40c",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0x591bb612a232cd96a0b03daa5bf75c6326affdf4",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 54573523,
+   "tx": "0xa38d72089d853913531cb7572c586ef7e17f09c90a51f5d6b0d976d2ede8d07a"
+  },
+  {
+   "id": "0x7460c76e24436a2a187be2c584cdc84c01b6014e7704fb414744e4ce0456ca9d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
+   "oracle": "0x62af5087dcfea9a1971865854b67a28ffd3849ac",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54573573,
+   "tx": "0x899f886b89ac3823b402a50b530c84081f8526da29f4826689629375c749fa24"
+  },
+  {
+   "id": "0x35bc0628f10ba7e29cda1787ad9af465092b112ef409ab0dad857c4f53341c61",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x17d1246a32cb40e0db59fbc1b49660cafae6ce47",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54573590,
+   "tx": "0x9ebb67cf67c2713d3fc79b9665b5a93d990779a5432c45ac0362b000f438debc"
+  },
+  {
+   "id": "0x7e375e21ade5caf251eef3e820bf8eda0e08f1378fe4aaedad7ead437be3e0e1",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x12f190a9f9d7d37a250758b26824b97ce941bf54",
+   "oracle": "0x2e5ee5ba2f128d9af283f365a0d8b816bd9fb2b7",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54573608,
+   "tx": "0x1e7a91fedb9287c537f37bf8b694ec8c3c088ddaa97b1aa2528b68f98e2ec8cd"
+  },
+  {
+   "id": "0x52a696df717bed55532a0cb16490cbe45b23f44e0bf4a4761968c9aa43fc4377",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+   "oracle": "0xfeebcdb299115ed9bddf72d142296a122c722f9e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54573624,
+   "tx": "0x2bf6b398f148d7511c22a5990d768658aa1a3be9becb02676380a637e1fae88b"
+  },
+  {
+   "id": "0xdcb03716ad496e58390fb5c5d8b1f0a196f0b923482f17a3c231390a39e9fb67",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0x886b223772133b2df2ce8974ef37f8079b80482b",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 54573643,
+   "tx": "0x4170d905df518f4d7e9bb56aa230b99d6af72c298332ae8de90ddb8ff933100e"
+  },
+  {
+   "id": "0xb416b784f4925f4885ca1fa7d4a1469a10f300d6525bbe23411d62f711d991cc",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x92fd66527192e3e61d4ddd13322aa222de86f9b5",
+   "oracle": "0x6507b6c441d46438f49882eaf487e3aeabdd797a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 54573662,
+   "tx": "0x20815ca1ce1f0b6dc752ec13074feb5d14db6073e1e414b15db6549bfa2b2305"
+  },
+  {
+   "id": "0x8c170f5c5df593791640ac9fbac297d59d08c2e92e86f38fe52d38e929e60fa3",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x05a3d1cd21d0c88145e82600e62e7e496e0f222b",
+   "oracle": "0xb458d628f042533ed59713e001b2a04180465f88",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 55033631,
+   "tx": "0x469a4d0d2c1d0502b1261d3d1e66b8b9d2f567b1d1b1a070745e3cb9a5fc103f"
+  },
+  {
+   "id": "0x87479686089ea04b0ad36aaec410aa157401c05d26729a097b39e7b56ceeba46",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xad25ac6c84d497db898fa1e8387bf6af3532a1c4",
+   "oracle": "0x17e41f66223f35439d60de7d71dac657fbc5526e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55134336,
+   "tx": "0xcc258bd05a4bb3f9b07d84767e2319c855662038f368a713f2e364ae7baa8ede"
+  },
+  {
+   "id": "0xb1011e5297cba2daa144a443d15e6fe3b7ce0315a495796587b2c723995eaec4",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x1b0e319c6a659f002271b69db8a7df2f911c153e",
+   "oracle": "0xdd03e41f7c46ee394ce8448a4101845aa5990521",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55134392,
+   "tx": "0xfa7aeaab26da177ac44230d35e82a3678651be9837e1afe8e22fc76e4f53ec38"
+  },
+  {
+   "id": "0xd93f83899ab5f9daa8b92d36850fc315aeb0dec8c8856b7f607682477bdd93f1",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x941ae714ec6d8130c7b75d67160ca08f1e7d11dd",
+   "oracle": "0x118b8d4627484b27e6ad9fec0567983552185a35",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55134448,
+   "tx": "0xeaeb594feb4e5e3779f1bd3345e95896551aa1a465f059a565d7367f74665a06"
+  },
+  {
+   "id": "0x45e3e8e4320fc21e1f5dec5181484243f4ebd360c78b6f0338265c852c1eb5df",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a",
+   "oracle": "0x036e49bd73204a695526aa40d9fd860462d37200",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 55134512,
+   "tx": "0x0e9904b23fd766d3bd827cec932ccc8cb63df2c562133d3a4479ec3d2544f742"
+  },
+  {
+   "id": "0xafb1f7bd3f572bb4a6c74ab38ccdb5b00e78d2928d2dc9a7049e5e4210b8d6c0",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
+   "oracle": "0x0ebc9e0f926940e5e61e4d8e3cd785dea7605a6f",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55134565,
+   "tx": "0x06c3fff38c10da953ac087ac48a6e7f620e194bee2b7d1a4748ea27187921830"
+  },
+  {
+   "id": "0xe7c12d71f0ed01cd910ecbff6624737d2ef42f461e6c7e54b9c1d550f3865349",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc",
+   "oracle": "0x75bbead4761d663c58097858ea72596574a5c160",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55134607,
+   "tx": "0xb315c083ce8bf2a6ccde18602a966b493bcb1e16dc531da170f99305cddfaef3"
+  },
+  {
+   "id": "0xdffe5769f80af1a6e0b5c055bb3c459ca373c98e0e011092b7af125a6a0229bc",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
+   "oracle": "0x685983f76b0ec3edf01203e15e3c7d34f613411d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55134661,
+   "tx": "0x7f66046de3d6c2664c2feeccc610f69d9fa630d6ee568192ef82ee025bcfbfcb"
+  },
+  {
+   "id": "0x685273c261e143b9e594f6fad9bfde278dfb4e9a2cdfb394457495041c464a64",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681",
+   "oracle": "0xc296f27753ee7f533803f22ff33fa53b8c81f21a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 55134716,
+   "tx": "0x05a4134e6579ffedb8f62fadb0ec5f0ba0e72320e51a3e021f6327d7e0a0b1b1"
+  },
+  {
+   "id": "0x859b05cd73f0c4117b97591ca5b4425c8f54cfedfba72ed6347ceeab3d9beb3e",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa",
+   "oracle": "0xad11575b693b23bd916571b3a4939cdadc545c33",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55134803,
+   "tx": "0x9689122e2ceefd8a9347eaac758fd84cb76f0731cc29f4eabdb04e9752fb4d63"
+  },
+  {
+   "id": "0x87f4a3f273fc5bd538216c5bc80a07d1b36476ea9234ddd88f6e7ef3557b0ebc",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5",
+   "oracle": "0x7fd7fcdf781dcbeae113243be5bd4f12fed6fa75",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55134873,
+   "tx": "0x26af6a36621df94a8827c41a2d58e1d55280e1f9a34df8d5887bb6d2f8675096"
+  },
+  {
+   "id": "0xd3926328455494296c5c484d5f7e169600c67c7c6443047adf8203f9b182235f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x47f93d52cbec7c6d2cfc080e154002370a60daea",
+   "oracle": "0x1e92a0c8a5f2f934f02180050b64ece689ab23b3",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 55134949,
+   "tx": "0xfeddcde4e1d693660bdc54095deb82f94d17d3404e8a505af35bc489ec4d8eef"
+  },
+  {
+   "id": "0x2fa92894e626cf6671c152a1e44d98bf5dda5361c93bf4957e8b4398c204b832",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+   "oracle": "0x76128fd445d4e1785e59daa6b2ba2216436d9707",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55135030,
+   "tx": "0xba300418c7b92211d7103e5d83d22b78468b4f42207df63a688aa766e26d1c61"
+  },
+  {
+   "id": "0x0ddf572451b4ddf71b85b0b1b0083b412b71caa7474be4afd9ed8465ca4fad56",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f",
+   "oracle": "0x3a11e5919e1e742bbe7b2a501a1a70b60957fd38",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55135089,
+   "tx": "0x05200ad96edb95d8d7dfae26de61c8d3387ad32675810f68a8170120b1bf668b"
+  },
+  {
+   "id": "0xd2425a1980f10e53096076ecbd43d837b5e5252896990686f0618a24725419b6",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd917b029c761d264c6a312bbbcda868658ef86a6",
+   "oracle": "0x4bb9e561eb19d729718eb167e99dbbdd83aa32bc",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 55135142,
+   "tx": "0x3c8c5bee074b1dc32acd9a685944275561de135dfd1fec2f8c9c28e376bde956"
+  },
+  {
+   "id": "0x00bcba8b02759f13138726964a535bd7150aff98b955d0d6a0f65963d6559735",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xec262a75e413fafd0df80480274532c79d42da09",
+   "oracle": "0xaf8c2596c36c7071f3a5ecee18b6e6e19f4f4fa7",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 55135222,
+   "tx": "0x4e757e5bd906294e4ffd2b6193bf25565c3759e7436343542c0bd53bcd8d7ceb"
+  },
+  {
+   "id": "0x40b8233028846e58fc22dca599a503d77bfc131b1f02d8c622bf8efa64ea6c97",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x05b37fb53a299a1b874a619e1c4c404d52c36f4c",
+   "oracle": "0xac527af81b3b37bf876243a6502efd3674e9a504",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 55136163,
+   "tx": "0xf61f10fb38e41951d2642e9f28a82b251caef23232c22ff5b16aa3df0cce352c"
+  },
+  {
+   "id": "0xccdfcd98e6779322b28ecdc0c513ed3bd510ccb2fd15ee6a70d6cf142398db41",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4ea005168d7f09a7a0ba9d1def21a479950e44c2",
+   "oracle": "0x3a1c456e53eab70164f46d26f81504235ac09014",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 55136218,
+   "tx": "0xd16c4eec3afe47b9dea34a6579cfce10aef7a296e875102a3b74ce5430224929"
+  },
+  {
+   "id": "0x892a0adf84e7e752d8ad2ad61c9248dcc9657e41c6c7f7b94267491e60f0b382",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe0444ef8bf4ed74f74fd73686e2ddf4c1c5591e8",
+   "oracle": "0x66e5da27b5f095394891b6d5dee1c33ca3987b06",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 55152746,
+   "tx": "0x91d0978ae86ce0066d2fcf499b67b0c771d0d728e6306c130e717b8549c7e955"
+  },
+  {
+   "id": "0x3ac6e757d6d8ac808dc7f00a389b07b18645d3cbd198a353e6b877194ddda6dc",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xf31147989da4c19c060a1a6fc425981f499ee2b7",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 56849258,
+   "tx": "0xd225d7a0e647e75791ff85332ac896375c4afed61f1304e708257062b01054b4"
+  },
+  {
+   "id": "0x0f18d4fd8d86bd4d100b867b67e1fd38c80981fcd43e442313c2d5408da9352d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x8005d266423c7ea827372c9c864491e5786600ea",
+   "oracle": "0xa520a50a64ad58e5279fd24dceb5c1d4e41dbfe0",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 56859072,
+   "tx": "0xa151d3cb1935bd898b48865eaf9f14d50769766c0f8dedd838671c962f343932"
+  },
+  {
+   "id": "0x95312f02c1dae8407b2c80468a5657a9bd19c45ac277f1a61aa52c11444c5314",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x418da8be2d981f152fd9fc64ed42be2cdea52c5a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58487863,
+   "tx": "0xcc4fd7f60b333352013508a3bfc120647e9a6f887d22ef01c38b4b22b6e6320f"
+  },
+  {
+   "id": "0x10151e2ac82a820153520d9d77d56de1c84775e23b79bdc11e2e34282d9afa10",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0xb9bde79161100a218d8b036cbf69cbcdfb71440a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58488700,
+   "tx": "0xe07f0b7de31d82ffffa6fe8b5946ceca1d7a48dc25d268a2bb57bb5313e5a7db"
+  },
+  {
+   "id": "0x947ae981cc823024ea00b602f6ea72d049cac05d66ef096198ceeb998651c175",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xc03399c6b3179859f0104be26aee6f20f83589f3",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58489230,
+   "tx": "0x3445093af98dd4f4160a52fe9e728dbdf7b3e7b2207acfbab0ec7309f01a2484"
+  },
+  {
+   "id": "0xe29c7d3790037800101ecbad9c45de2067698d206cbcab7c25069a9f43c9eb98",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x21167ce53f2cd12be8bc8525e0fda8474b042158",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58489775,
+   "tx": "0x97a5961aba293c073a8f9d71cc74e4f4df07f9d62e151fd79e636b111a42ba9d"
+  },
+  {
+   "id": "0x7408b08b03e05ffd2d21c797489a0e77a28e4bb36acb4e827c69e805d06272b4",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x75e5f0e2fa72e6633371868ec62ddeaf534914d0",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 58490291,
+   "tx": "0x2557734afa513a82a2745c332c6dd00c8bbae3c7ac00384a29802dbfd74fb093"
+  },
+  {
+   "id": "0x7d4313cf1b0ede39395a2c7495dc1b1b47370caf51f70571d927f22e715e5f58",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4e62068525ab11fe768e29dfd00ef909b9803016",
+   "oracle": "0x7c38823d907bd3e78ecdab44ee0362fd0be2d7da",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 58718032,
+   "tx": "0x3d32e9aa267c04ecd614ef91caa7179507e3357faa739118581b8555003b6cc4"
+  },
+  {
+   "id": "0x8b16891f032a93b771347c9cb470a780e6699dd701553d3402aa3cdba6189c3e",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xed29d310cfa91778a5850538da28ed42234cb78c",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58919124,
+   "tx": "0xb54296b45b40bbd281816c8b4032b6f935d480f4a54347740b9273ef875350b1"
+  },
+  {
+   "id": "0x9b4b47cdf7e295341c6c6cdfd3efb9805c4a5b3d580dba0c0c39d3a4232b297b",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0x872f9d8955b34e841227a92de755cd63042ab7a5",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58919124,
+   "tx": "0x3205299cbf9548f509a36acd84b02d69e4e96026713fd8da958577370e83537b"
+  },
+  {
+   "id": "0xdeb4782d012d5fd3b24962538c2f6559049d70bda4dabd2e4212dacb96c28d45",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xd625d488d552775d2867194c618b945e5ddfe097",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58919124,
+   "tx": "0xd1c95891e5748e5a18d5ad0369f9bee649720f819d8a7a78c38d83dd4c6bea2b"
+  },
+  {
+   "id": "0x7fa81b10e5d21b2e4c571f862442bc11aff2ed14f02335868d0ff933fd40d0ba",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x12ec3474d1e321e0aab065278b97fbc7eda5f424",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58919124,
+   "tx": "0x262af9153c778df5dfccf5eb6e068f8da525a9e8e302d47d757e1a852a436cd0"
+  },
+  {
+   "id": "0x2e1859aa8f143b7220088f80562c6dfe0bf8e52b87d9cedf8da8805f231994ce",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
+   "oracle": "0xcb9a035fe0e8f321e36286405febc70de42db34e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 58919124,
+   "tx": "0x92cfd7f769da4fecf0e4ad69a54aaef066b87780da45f21929802eb19a1f92f1"
+  },
+  {
+   "id": "0x3ebd43d91c3960a9fac32bedd5c60428e0e414de5bdd67fda770207afb0eb615",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x6330d8c3178a418788df01a47479c0ce7ccf450b",
+   "oracle": "0x3ebd3088b69a5eec3bdf03b82ccf19c3bc1fa894",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 58919124,
+   "tx": "0xce0aebb6b805ace4e553d5d7744e5e4acd481dac06d44953099a79cb6b7516ab"
+  },
+  {
+   "id": "0xa85928d77bd25cc348e13ea6587b8b3ca3793f4af5e5db8ca07d0f20fd5cfa99",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x980dcf6766fa79f5cf0c4aadb3ab477ff15a9619",
+   "oracle": "0x72e34ebe97224333b0d9e757a3d306f658aa6926",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 61232647,
+   "tx": "0xd367a61803c112a72dc4efe9cc74ba360f536a45a102eea95eca7cd2e4758a89"
+  },
+  {
+   "id": "0x7c937a27516c7ce2cbcfd07d7558fc024d684361b82bcd9e6d4bb5f6dd9e8050",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
+   "oracle": "0x11c5782ff9440bf48f032d71840831be5f405ab3",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 62158717,
+   "tx": "0x4e8243a13dd5d03b4c40fc0bdba08ace2d63d8bd6fdfe6d130497097f32369ca"
+  },
+  {
+   "id": "0xfcc1d59436a291271c8931925f09c211cbb34244401b082ac3bd8d2b50963f20",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x941ae714ec6d8130c7b75d67160ca08f1e7d11dd",
+   "oracle": "0xa8ddb73954ca5bcde36d68d61ab9237d03275fd0",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 62183405,
+   "tx": "0x48e04d45a79212014ccabfb5fa9c8fcd4cc442b28c783905c0c7bd4a8db940f1"
+  },
+  {
+   "id": "0xb66d504f2207f15d2bc3f0039c461f6efae91a1627e6c73288b2f4165a5b2f35",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0x1a0995d2bb8304a91c4d42ac13245f4ca036fadf",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 62183770,
+   "tx": "0xa6faecc3884df8012de8c3a75a1625d8d65205f7a403155bb7f5a509d1c889a4"
+  },
+  {
+   "id": "0x1c20e013bc6bf7e356a3b7fe0ed8a92deecce8e56680900d32e466a86f356b15",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xc53793f920182835532bc7e69eaab0ed455d0558",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 62365785,
+   "tx": "0x20c618fb96d8c044e36ea3ac2065591e159640428596d8ec7faa1677304abe94"
+  },
+  {
+   "id": "0x1b8b34fd794924dcbd8c92f5efc54ccb1e977ad4ff2386f7be6d4d26a2fbdecb",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0xead960d619a70eefb5d76a25895f8e0423cc6c4a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 62365980,
+   "tx": "0x5b4b4c2a290247e3eeb82db3e0422c5b6a29691621a419b90f6e6deaf4acd646"
+  },
+  {
+   "id": "0x17d2f23d96c0a7c54197556f966a49e2802e49b574d8e39cfb3e1c0d91bf78fe",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa",
+   "oracle": "0x8d5ea9596311e766a01369b069a81fd468772ecd",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 62366184,
+   "tx": "0xa3ddb32594ba15990bfec77a40a6925ed6e1ee9be48842cb511babb45aff871c"
+  },
+  {
+   "id": "0xe077b1bcc0038cf4222e10ee6f6fe5a2749b8d20083ddb53e3dd4e68516d86ed",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681",
+   "oracle": "0x1f62414e13b10046a4cae31168831cd7148c3547",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 62366369,
+   "tx": "0xae38d7b8ffe72fb2549588fabc7606ae79820ec8cfe23a1e37f54c40f1b5a099"
+  },
+  {
+   "id": "0xdd5526da32ddca02fb46eca8b982c3d396a23709e17e96ce116c71c3360f3adb",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x284358abc07f9359f19f4b5b4ac91901be2597ba",
+   "oracle": "0xc927890355242959aad7e6e76e738cec18f4e9df",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 62723086,
+   "tx": "0xa3f6a9b1435ae84e60966f6bedb2e25dcd8afad617238531e48474db2f3875cb"
+  },
+  {
+   "id": "0x8b6d2a1f15140524fdc359783b29b22c65972b0c045ef1be476c81c8fef5cd8b",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
+   "oracle": "0xd0d07692d28610d90798c2176c6953e40fca2bd2",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 64398534,
+   "tx": "0x98408ddaa1894994b56e5fe686a1a75377543d727a830282f96304353395e46f"
+  },
+  {
+   "id": "0xdb33e1291a096be5b9c52aeefec7c8b46cd349d3b8294fcac80bb02b7e2bf5fe",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x13879886ff32a2ed8a59b203eac46695bc0145ae",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65230895,
+   "tx": "0x3e4826a4adce95ae320663fc2c0dd54c690d96258b78408a163f71b727c32ca0"
+  },
+  {
+   "id": "0xe4b8efc2c4dfedf7f3935a02cd5ce6477c64e9bb5daeeb74323dae8e4725e7e8",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x48c07da26c791f64e688454d5fea9f2dd4f4f825",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65230979,
+   "tx": "0x20a20443e069e207ca12e809c54fbb92d1aff455f283a04e54009ea0ef00a7f0"
+  },
+  {
+   "id": "0x47baa250d10b6969d3177dfac9b1235f1fb32e35a0d52609d438c800bf3f09da",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0x68c24d810ae6480c8c2e9b0d98d4fdeb35dc4a90",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231063,
+   "tx": "0xf05d58f5f3c641a748ae32f943fe56fdc790f4f36c27bce932ed1221784c00f0"
+  },
+  {
+   "id": "0x90ebd955bb4856b717e0067517f29c232adc38468aa5f512e29240e86a030764",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
+   "oracle": "0x05c2fbe2b37b99f07e84c2aab550536b3482d1a1",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231147,
+   "tx": "0xe56947ba452da88c0a670b206086c84ef4dc4ed46e4b27a6c34c5a06ed994bb0"
+  },
+  {
+   "id": "0xff762c8aee3849902b33d8ec6432668f19f88b755bf3dbf186f66a2cac7750ca",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x12f190a9f9d7d37a250758b26824b97ce941bf54",
+   "oracle": "0xb1e9ae2b51875b5a0af7290189bdd77f9758ee3a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231232,
+   "tx": "0x096633a48539b05655cbe6e297bf73c35095820e0b507e9afb84bfa432f9048a"
+  },
+  {
+   "id": "0xdf97197c9ba7bbc6ac8cb9f7d330ad9f7c908213298ac2ce9583bed8e60f5309",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0x45e0391c9ca821c6d4b24da757ef71a377682c1d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231316,
+   "tx": "0x8acf70febd653c5c97f22623c349bc7767b1e6c00719877903dac89ddbc781b5"
+  },
+  {
+   "id": "0xe1eea56f55e987d18f639f03a30c921d258d58e3fd696ef2afc2af1bd134d8ce",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+   "oracle": "0x07731e851f11d0e2e9e862461497e56e47cdac04",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231401,
+   "tx": "0x176a1d5bd2e5ac4a698988724d5cc39c3201ee375055a148e57fd4997be461da"
+  },
+  {
+   "id": "0x7faafd3f2f50ef0924fb36082fae8b168342c74460d9fbb3570ca239b32fd6d2",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc",
+   "oracle": "0x1f293351b2c6c136d7d0f3cfed020a1e927418f0",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231491,
+   "tx": "0x96c8973a919098431eea4b6089f74f821aa099b6e4a9b7c0be5ed0adda1090af"
+  },
+  {
+   "id": "0x967fa72999996bcec63cf5029224d14146cf1241a83ff7ff5fedfb8e6db3f737",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xb0992820e760d836549ba69bc7598b4af75dee03",
+   "oracle": "0xf5af53159be4b9907810682d346fa0d532df3144",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231575,
+   "tx": "0xcdf390edd8fa1ee5e819b5b5df93345e4f8bdd302d2b210acb57bedc28391b86"
+  },
+  {
+   "id": "0xc738be0459585868fb5e8afa522f1597e72cde9488ed86a5402bd17f7b47ab39",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa",
+   "oracle": "0x837fe12495ce129316bb50256953188f02cc9a24",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231660,
+   "tx": "0xd31e0c1cbd859912b7b3f8322a3d064d830820b2271e030b5aad165906e747fb"
+  },
+  {
+   "id": "0x9c54e02182f7d53d062675674bdab30aa01bf8e4616838ee8fc2f6acccb05401",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0x9c3c7a4d4107c73de1e2741b909fba066b76e3da",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231746,
+   "tx": "0xd2cdbfe844c4c9bd1531566cec484fe1aa3bf8c5765a17d8130283d3800b3849"
+  },
+  {
+   "id": "0xad21de31ad13b7c221565206b10490864f2be1fd0514523ae56bd6575a616d23",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0x5e27992cc92b388dff0e2f9c5d0f99df82fe8841",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65231835,
+   "tx": "0x870f30a4f768060eb1000d0ffeab475c56b950416d7c71a156336fc8b4079a05"
+  },
+  {
+   "id": "0x8eb2931c4a140c25a8bdd6ccc2c56693e69022dca4cc046b273851686895b34f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x92fd66527192e3e61d4ddd13322aa222de86f9b5",
+   "oracle": "0x92f819a8aa4a3f414c85a133ac67a7eff990c61d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 65231919,
+   "tx": "0x29630c7266c6cca33548c947d6e5aca6cc949912bfebf2288a0207f69246f64f"
+  },
+  {
+   "id": "0xfdc77ba2fc1a4b41393b7531623ca73149edf30ad65f5709841f9e47f3f42418",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x7f0abef0c07280f82c6a08ead09ded6bae2c13fc",
+   "oracle": "0x34344970956ce05304d113ca57254fdffacfa443",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 65232010,
+   "tx": "0x847aa6ae8b2f036fb5c6901e62b54bf67c837da6fd1e1b63a6255c8fedf21fd4"
+  },
+  {
+   "id": "0x9d61e320efb766ce5c375032b399f08afe644b095a9cb0b2d6d1f6ab68399a6f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x25c288e6d899b9bc30160965ad9644c67e73be0c",
+   "oracle": "0x2ffa228cfd93bc2173537615bd4a8bd30e718a88",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 66381792,
+   "tx": "0x724a8853e6f7553a39b1cc6c26c0ba252ec883976bd89c501109930867e84e56"
+  },
+  {
+   "id": "0xf5ff7d546af5e72f3912d2aa723088fd0bf66fddc158714995637714d9db6e4c",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x37cf511fa79b8446f1c23d6a81df117f28240be0",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 66554173,
+   "tx": "0xc4cb25ec92e85d947b4238045078b9f94c4f0c54b53dd63ef9a09f0ceacdcda8"
+  },
+  {
+   "id": "0x21ea2a012b888120e328775c2a7bf6fb4619cf4c4c631ad1c9b6db51f8882d5a",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0x90805011f903b1d31ce2a3c6dbfdccff282b30b4",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 66566832,
+   "tx": "0x94450a1f885806419af93a04a2dcf351799bed48a64a9954ef7d5a41d88649cd"
+  },
+  {
+   "id": "0xcaa167af7ba0422c76424fae56167b7db25bf19f4f435215e6dd7d06a943bdac",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0xa39f2c101bcc19ad5d0c7b83281f94a5ade2a344",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 66586535,
+   "tx": "0x690bb436bb4f0db2fb6850dd7401c5eff4f75ab2b229b632cb5f2c568b591dad"
+  },
+  {
+   "id": "0xba01f6625137b692c5dd86afb8e654b4016d7b64e36dfca4124e84bef98bc4d2",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0xe8f50ad9c0d52dd90c324d63ae936681e6736b2d",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 66588297,
+   "tx": "0x753adf9c136ec55b3d681eec540279dc1316bfd3f7e8fbe375145d50e1d9065f"
+  },
+  {
+   "id": "0x22e4598e5cc16cff0056e72d61c5f1f2f8bf5bbffc22da5277ab196939c8a59e",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0xe343124476849d6f161e380d682b9603e97903d3",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 66592140,
+   "tx": "0x22010ebd61a9e6d9a219932f59118d4111fe9009552441e2e90cb7eb71c9edef"
+  },
+  {
+   "id": "0x1484485e9ebcd3c5b70c18ab30369ace2a2807e36962fd46f6c19be79a84a2c4",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xc65d284efa6a3df34540cbc8ba7c7fcbd0258604",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 70441454,
+   "tx": "0xbca5e44cb6b25e93f659b9d4fc52eb2ae19e2f569d6a676514be8d994d983154"
+  },
+  {
+   "id": "0x516829adb04c8351c09747755eed21f4514370e2df11a73c89054fef7de316bc",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0x69190621e300cd2bc4cbb80777b517691ee80f65",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 72601542,
+   "tx": "0xe7cc78e6bce947d8b1d95f5853d9ce0f11b30fdb2bc730fc69c2d085ebb65419"
+  },
+  {
+   "id": "0x3d9b0c04e374f7b50fa7a635393d2ecae23f45289e4e23f83793a6a611010918",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0x88b628472e595725178cc3e5e2ec70ada67f80f0",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 73454024,
+   "tx": "0x6ac7a5f03bd021d0b3cdc0d28ba76a4b8f43a1840cb7372fb9c95091df8ba09f"
+  },
+  {
+   "id": "0xeb1739b2a69dd22a4285d366a06698a01018b37c24d2994fefe19cc72f313613",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0xae67ae490e82f186f34977cb6ed117b2585ecf6f",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 81764515,
+   "tx": "0x267630f6de818b8f8630de8e847b36e15daa44783d578418762871935f9ba7db"
+  },
+  {
+   "id": "0x5d50363de3da5fa63b7480033fb29f413d4625098658c05ce746393e964f0631",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5",
+   "oracle": "0x2ed361f6d1a8326e4677bb2ba66cc36b08327c08",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 84126217,
+   "tx": "0x04837082979eb5de312a9a16d6b0b1dd98b3b224689e5df265bd7d50ff874397"
+  },
+  {
+   "id": "0xdba3765947667f0cf485473a3962cf5cf290f05e53946b4b735b70d73da207b8",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x9e75d0d1d34d66c6c1d38f9f7f8911a59fa93767",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 84126480,
+   "tx": "0xd36a0894e817d63b7e8fe92db33a5c8659c056ed9b13308654ce19fddcd1da58"
+  },
+  {
+   "id": "0xac34228623c8a11f192655f282895048154478a683eee46acc9d1c21996741d0",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0x3128844469e330ba16ef32ce1b1b1d907e7878b1",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 84126735,
+   "tx": "0x15657e8449a158ecf93794b220a653306f4616f86b9afe490cb60b695cfc90b3"
+  },
+  {
+   "id": "0xbd18e5899638719881163fa80c9508ed14043177c63619035355d64be5b6c761",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
+   "oracle": "0xd409127980ab6f125424659ce1b747ae3c3222ad",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 84126984,
+   "tx": "0xf78f77f715c07b0ed427d9108c8ae15f59910ad05bb3e09f1a42c7aead2fbc83"
+  },
+  {
+   "id": "0x9076554cf8ecbeaa5cd344931dae6452c2b9bf90b04c9d3993c654da63b8a662",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0xa54d2478a57b79be2b0d0be7695370aa6535d451",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 84127228,
+   "tx": "0x952276261172efa58cafe60ca61c27b964f3885a57d2b0972dec7b2774dca0b3"
+  },
+  {
+   "id": "0xc95ee21e79aa9e8dea6cb8ede0bf4deac87bbf6bebaae5356abbd21bbae1b64b",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0xed29d310cfa91778a5850538da28ed42234cb78c",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 85676723,
+   "tx": "0x00f01f1ddf4a3a4776819ca3e291fe31497512c071b628c76c0cb4f64891d3d8"
+  },
+  {
+   "id": "0x52260494815abb0ca17ab82d33133c270487ce50937c7e0bac309f051db75cdc",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0x872f9d8955b34e841227a92de755cd63042ab7a5",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 85676733,
+   "tx": "0x721add0e7a95802bcd202d3b0f71bef796fe0ccc145a84e527646af729da4e59"
+  },
+  {
+   "id": "0x2695be2638c98241c887e4cad4eeba0f01137205f46b9e302edab04b5fee0570",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x156e175dd063a8ce274c50654ef40e0032b3fbcf",
+   "oracle": "0xcbf398967c545a3164cd946ff1ca661fb9737130",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 90010996,
+   "tx": "0xe8e220f637205d31c41970de11ac8f8a50f758aee34e7990cf2e7f6577b50a39"
+  },
+  {
+   "id": "0xaa5c15428a5532e10f6ef598ff1bfcaffe41f3c3b37247399adb35a1cb5702e2",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x37cf511fa79b8446f1c23d6a81df117f28240be0",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 90027840,
+   "tx": "0xd2d622993001190b68c4624a7b9452668a1f792d6310f27c03c3d45a4614bab7"
+  },
+  {
+   "id": "0x23c0167aadf110116e6c097c19c1df7821e14b2a41c59feffb48382a7c8adc83",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "oracle": "0x4230f719014982c5c975a74167b75e838775cb59",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 95057880,
+   "tx": "0x2b68159620c87afd331da546ec21bda84d797998e03fcb4ad8470033c1e43c1b"
+  },
+  {
+   "id": "0x450ff6334e7c184fed83e75b60728ad345ef5225d9abe706bfe11afb6c69e6ba",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0x6346c2db5517c6984a8cdb2d78c24ea392bd3e04",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 95057918,
+   "tx": "0x009ef23b87d0ed063574dfd359e90d6e95d6aa361ee69c2d195e5f78ed3929f6"
+  },
+  {
+   "id": "0xac906b22ff796d37cdd6386cd2ac61b6cf16763da9e7db9610ae9380e087755f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x92fd66527192e3e61d4ddd13322aa222de86f9b5",
+   "oracle": "0x52c8cbfe24c337c6715ccf6e3ea295c91059c580",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "860000000000000000",
+   "block": 95057953,
+   "tx": "0x833f44ec56c41422f8f3991fe5163cb0f4a15f6793fa3149bd6305a006a79b4f"
+  },
+  {
+   "id": "0x7395d94aa9a6c7aa3cd752fc5c92f2f4a231e65e6aec1cac5a06c6cacd495b39",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x7f0abef0c07280f82c6a08ead09ded6bae2c13fc",
+   "oracle": "0xbe1a7cf2d79ef0fa3d288c261f4cc1ef34494aaa",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95057988,
+   "tx": "0x27ad0a45dc6d9e6141d971d514c1ea4d992a32b484c0390aa83b93222b2355e8"
+  },
+  {
+   "id": "0x8a0d62ab140e38fc191182f355c1d07c044ac5cd6b453fbb68207ebc7f45ed25",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f",
+   "oracle": "0xffbe03c99092b6e2b435db22620644a9d75113bd",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058016,
+   "tx": "0x3ab6c6c6285f03c988417b2634f3669fea17a08bafb13b4f13848ed207f62140"
+  },
+  {
+   "id": "0xa043b04de6a5a79165791bad1ffd83be5711e2777359a0c1573c9457acd43525",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+   "oracle": "0xef2bb12751fe1d4b437011c129bb6b9711969663",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058053,
+   "tx": "0xe93fcd8c78243fa082821153893da6b2f1dded2f17098911aa9d403fab6713dd"
+  },
+  {
+   "id": "0x267631a84fd19ad83507b01a8ea998e7f4fed6176225f91cfd8f51a8d5dd70cf",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "oracle": "0x20ebd181b0337b0c20acc8ad81dd6422e0f33bbd",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058082,
+   "tx": "0xd88303b00d543426e70ecfaeddcbd2fe755699d9b7ed44b5b971b5503f2a41be"
+  },
+  {
+   "id": "0x0a0aaf0d246540dda02cf1b8d96cd9463285a74288811b1ec93fa5de58858b96",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
+   "oracle": "0x777e4504768982a5f11d4a55415a493d50afe265",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058112,
+   "tx": "0x3b3e51d495040952be6c64edc4cd3d1108e4a8b033c6caf15a3319db2eafb544"
+  },
+  {
+   "id": "0x3d1ee48fa4e9154b7db671908accc0a3b7a19cbed1bfdfe441de57320c419b43",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "oracle": "0xd0bfe203e1a226d69e5b31c776a624e49b7eb28c",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058141,
+   "tx": "0xe0e3555901034e5369869bd5f59d4d294736cfae8eefedc3985d40395eb54489"
+  },
+  {
+   "id": "0x9e3eb14761cca8f142028e5b9c9e1baac6fe9dfd5fb9e1d1c740dd44f7f6377f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x12f190a9f9d7d37a250758b26824b97ce941bf54",
+   "oracle": "0xad1a720e543dcfd962dd9e80fc00e746cdbb5019",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058176,
+   "tx": "0xea26b9a948ce12a1168a96e72571ef24f69eef897a50daa74767d66890a21a3b"
+  },
+  {
+   "id": "0x9f68e9e709d8a8325d103eb9966bac95da91f5260d3497b16aa513d36c27970f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+   "oracle": "0x6ca20c54693c4f91e25d8aa321d636f21b91ab84",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058213,
+   "tx": "0x16a06328cd6a5feb4d225e9865483128f531bf4e2c08fac53a3448bea4f8ddfc"
+  },
+  {
+   "id": "0xd7332755b50c2b6224837fbeb97676fccd93a92cc7aa3e319674afae0e802cf9",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "oracle": "0x6603eaed79775325cd2c8e639e63f75bfacf1474",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058251,
+   "tx": "0x86d88349c089ca075a7fce85dd19c141d07576a69a13ef523af8706e448941e9"
+  },
+  {
+   "id": "0x64c8368644dd17f4b91751db89d4a60dc39d8b26c87b2260835e859e88f9287c",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa",
+   "oracle": "0x7a0e9c41b1b6339910e99369a901e229c138599a",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058280,
+   "tx": "0xce6646f2b5d0c11cdc3e0f500b25e21b87e5e85df90e0283b675381a85f43570"
+  },
+  {
+   "id": "0x2e4e2917cbbaf4044f51ce19b73a562534a5bb4e74a947b2d38bf78d137d4da2",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x47f93d52cbec7c6d2cfc080e154002370a60daea",
+   "oracle": "0x4aedca399e1f930218f604c76fd62010211107ab",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058316,
+   "tx": "0x54d5045a91a03d081a84b13544e338911eca095ebe6dbc85215d442d180e43f3"
+  },
+  {
+   "id": "0x46d0643ec205745da7e9f204eb45b18e0421dbf92e79fea668e7d9e453392933",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xb0992820e760d836549ba69bc7598b4af75dee03",
+   "oracle": "0x48ba356e8a6829ae1c4fd4fc4d81fa012dac3014",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058355,
+   "tx": "0xdb0e199575f51804bead8bf9c9c7852808eef4ea806ea7ed3c8a766be49616ae"
+  },
+  {
+   "id": "0x196d28d94d07ea6ccdc37afdd8e6fc102c0bf95ad838fd52df29c0c73e5b1373",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x941ae714ec6d8130c7b75d67160ca08f1e7d11dd",
+   "oracle": "0x9ec6e2095b59542557af488ef1d064a6e6d56c1e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058394,
+   "tx": "0x81f981c98afbb331a2b9e6c866beef2ab113910b73710b7a066a4bff570e2aca"
+  },
+  {
+   "id": "0x5a24d241e793d13a504f1dcc8d184ef0e2e73d929e7932fa74085f5eb551eb17",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xad25ac6c84d497db898fa1e8387bf6af3532a1c4",
+   "oracle": "0x65141ff76411a15f0dd36e3e5d953939da0e0bd3",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058433,
+   "tx": "0x23d09497d38ff37c627d96f73190add96cb767e969226e1cf2e9ab839fc042f4"
+  },
+  {
+   "id": "0x185417b9e084506510dada65c4323057aa0e88f5214de5ebbbb121a887f99df5",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681",
+   "oracle": "0x6d2608a7d3c906adc4ed5d7f0e181cca05aecb64",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058464,
+   "tx": "0x7d16aa0f7ddc9b466a9984519683e1862ca9b04a6e83b28a750096772d28aace"
+  },
+  {
+   "id": "0xf29691a2b64f8febf488673b4539620dabf78873c1716572381c7a5b4c1fa1b5",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "oracle": "0x03237e85d1676e7cf0220e27fbc500600ba0f0dc",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058498,
+   "tx": "0xcab61aca1acc3474e0b5648d3a0d1c54688f6c19bf9dc5b992d2b409d50e54c2"
+  },
+  {
+   "id": "0x045452491ffeba4c8f4d1406fac88b1f6fc0f9d464922e100c67580159164759",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc",
+   "oracle": "0x4cbbed06e16b41e5700aa1db4becb166138f9966",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058541,
+   "tx": "0xe7edb204e7e1293d6b488dc11eb23f0c9abd00d16fbfffcb1ad5bb85022385cb"
+  },
+  {
+   "id": "0x128e56059bce2368bb009befb920fbae224f82e1025d532acc9546dfa4701b70",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
+   "oracle": "0x11d4c0b7c390f696b3255f9002731aef7e0bd9bc",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058580,
+   "tx": "0x17c430f3cbfdd1ed8151a652536deeddec9fd059207a2e95121db1a1012df248"
+  },
+  {
+   "id": "0x6e76af7c6b6ee4e0a60d5acc4f918fe4a132280ec070a0521498bdff8727141c",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a",
+   "oracle": "0x3885f1ce837d6e48108a4b98a21f9de04d07fb7e",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058616,
+   "tx": "0xaab076bdaca371200e1dde59223dcca3e691f0bdaaef3e5c2a11f8c7a388adf2"
+  },
+  {
+   "id": "0x7f409a542c8631e0166baab271519a64974630843e431aa26f3b8eb0cc9cd99f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "oracle": "0xf6480e0b3453771739291d7333649eceaeea64f4",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 95058650,
+   "tx": "0xd4af914feb44f35ce59903ce494447b8445afdff0a5f2017828250d294be85b8"
+  },
+  {
+   "id": "0x8c8b82adeaa569220b0ef47b40c3f89eceb36ab5e7770da7462b1bee60aa8645",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x6330d8c3178a418788df01a47479c0ce7ccf450b",
+   "oracle": "0x20c44e7957387aa27799cb6cb535d88ba7805020",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058691,
+   "tx": "0xd6e7ecabd80a9c6e610123f5cb70868f156fc2e8e5bb65207074a99c6bf62c5d"
+  },
+  {
+   "id": "0x8cd1c04d0a0abeeaaf52884f245f8f7d6753c67b7604920bd3edae40ae2484ff",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xec262a75e413fafd0df80480274532c79d42da09",
+   "oracle": "0x060567d35d65124c98469c05592ce5c50e43e0c9",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058724,
+   "tx": "0x2b94a5f05c9b997d622766c351908af294bbea11c0c17cd042b8c3af5629204a"
+  },
+  {
+   "id": "0x84eb03146feafc87eab0ab68c0b7205f97d014d4d00cf6c7a36a2a71b342aa66",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x1b0e319c6a659f002271b69db8a7df2f911c153e",
+   "oracle": "0x2cc36ea6692be509870b7c99ee5e83c10662a5db",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058762,
+   "tx": "0xe402ca81fe149998ee8177e47e736652af3e6569fdec14a77b3e31c72bfa82a9"
+  },
+  {
+   "id": "0x8834e2bc4fb3c2779fb1dcc494d9d9e9f1ace039ea5033bc9d40df349a087ee8",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
+   "oracle": "0x4781d8b3e288a49af31c7c042065f0aceda9aab6",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058802,
+   "tx": "0x9d1244cb35631baabc4c749f4bae0ec17cf1023ba4e50c0faf4acd04d7b7d869"
+  },
+  {
+   "id": "0x3bd9724f1ac9d1def7d7fddc70bfb86f37cae7b4f1f47a6401e79b4662f79296",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5",
+   "oracle": "0x30db01f566017231195466f5567ac6891745cc23",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058838,
+   "tx": "0xf3e0ba47b5f7e8a51c19a886fcf9ec8e60c87cdd77af67784b9433a4870dd053"
+  },
+  {
+   "id": "0x92c49cce11a426d8aefa7202699e29cc79e7e5bccf14b1c750e528b7c0d62601",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3",
+   "oracle": "0x34d3dea62935b67b1b86f102ad5153c95810b6f3",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058869,
+   "tx": "0xd11b59aacfeee29dd2df29fd9e80e0fe5db749ef9067c01ba36be6a0e9ae2a9b"
+  },
+  {
+   "id": "0xefa03a0f992883f241bdddcdaa3af5e21b0d8d6e733b878071c22162a2a62d05",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x9d9c6684f596f66a64c030b93a886d51fd4d7931",
+   "oracle": "0x855e58f8a27ca71a9fa37c6e98ffa37a79ef1da4",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058896,
+   "tx": "0x97a75cf68fc43aef88623b171a18b278cf6189eae34d72d9e434a955945f5e25"
+  },
+  {
+   "id": "0xe799b12f5a09ce8ff0f4656ee957f35a4bf595ace1613217a5bff68a7becdb6f",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x3b14c39e89d60d627b42a1a4ca45b5bb45fc12e2",
+   "oracle": "0x7744b86c97455a8740e8918f595a128dd0513832",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058927,
+   "tx": "0x64ae153b90f8811acc943ce14ed594e94b335d9c5870afd1da4ffe600599555f"
+  },
+  {
+   "id": "0x182b1eb9e77bf627b39cf287d89ba07e278ab44c1f5f574651f6db90e8878438",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd917b029c761d264c6a312bbbcda868658ef86a6",
+   "oracle": "0x95ec8d6dd5e718a72876e3a40c650cd21bfca7ca",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058956,
+   "tx": "0xacc9ca693136a6e68d2f0928ba558bc4620d3aba81faa8e329bd285b3dbea8fe"
+  },
+  {
+   "id": "0x342021bd29f097577ef3c64844819705ae9732dfd919f1598c3260ae9318965c",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x558378e000d634a36593e338ebacdd6207640efe",
+   "oracle": "0xbfdf14027761c754281ac106294d48485ba7c581",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95058989,
+   "tx": "0xbdc69b18fbefcf873d58fe54095c30b159e8cb521156fe4e523f8e345a022ac9"
+  },
+  {
+   "id": "0x63573721ba85236bcdef4ed9ea85cf748354cb4b927a33e03430c1a3709e1c18",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x284358abc07f9359f19f4b5b4ac91901be2597ba",
+   "oracle": "0x40e4b1255584811715de85f12506275c9c8708fb",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95059019,
+   "tx": "0xc9352b6ddae227ed340901f7d9b667947d6cfc6cd24bba2204938547cc3a2df3"
+  },
+  {
+   "id": "0x3e038f48e44dd03a92d2598cbffdcf66141a13546f3b20ecc6c527d98581ac3d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xcbb95bbf36099d34da091dc6fa6f49efa257cee3",
+   "oracle": "0xe348bb9d5008dbe49a30b5a4a4702dd59aa163bb",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 95059056,
+   "tx": "0x741b31d46925322fe3a9675d84abb8dab4591736ec9da72f10d2829ba46a8ebe"
+  },
+  {
+   "id": "0x94ed33f7f7434357e585c041f8b14c47ddbd30af3ef178555e28f385e4e2460e",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x2fdaa4604f10f4ae7f66fa48a174bcd25b1ece20",
+   "oracle": "0x3a44dc99672261e6e0b27bcc6ea56af661d089ab",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 105145281,
+   "tx": "0xe3d9be012c6e0837f916d2a2ce8ec63db83499bc82b680fd2858d708d801d685"
+  },
+  {
+   "id": "0x3989ed1bdf371e4750ac4df12c1698f62bd687f2f7791dd895c570b2ee259cfa",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x9a7842eded60b0fe1e03eec342c82a397c821ed0",
+   "oracle": "0x49533ff4950df91083cca3f953e4300215b14b82",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 108569516,
+   "tx": "0x581b0847149b1bb72cf148d23eac398fc6df93a25edad703493753c1bce4655b"
+  },
+  {
+   "id": "0xb8467396a47912a48ece74a6f1745edeb779034ebfe54a066ace6dd8f712329d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x822cc93ffd030293e9842c30bbd678f530701867",
+   "oracle": "0xfbf6bba1b8be9a7254d36ddd8283556b094ee392",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 113423398,
+   "tx": "0xb438d8111473d5139976957edad318bdd016dcf984a5b295e0da2d19ad6e7c66"
+  },
+  {
+   "id": "0x3296a706b7d6e63cace856d115b14b4a92b6a0bdba6246f2ad35204c6a67adaf",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x5e81213613b6b86eab4c6c50d718d34359459786",
+   "oracle": "0x38a6ef0248c35eaca98abc5dbb5ccacb5c21fb21",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 117250251,
+   "tx": "0x3cf5e78e5ceaa01d9c8826099a17229f358b078689b6e1ffc360f5769e47a19b"
+  },
+  {
+   "id": "0x4ce96d5a62f2bee146ab8b188d974cf54e3916284dd19dac21507386894f339a",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x5e81213613b6b86eab4c6c50d718d34359459786",
+   "oracle": "0x38a6ef0248c35eaca98abc5dbb5ccacb5c21fb21",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 117253247,
+   "tx": "0x72dc632c11be2cac193aca95f9815b16550ac8093563543c1cb43e6bfd1b19c7"
+  },
+  {
+   "id": "0xe4d2c0b014bebe73408e190eba2ed19719dc1bf479e4762a165208db86c7dc06",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+   "oracle": "0x9c310dfec958698b19d6a6e1e399038308573fc0",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 118431936,
+   "tx": "0x44d1304752f69ce7a723264d9c5f59574cd83066a2e5524803b35c1cc581b283"
+  },
+  {
+   "id": "0x51318ab2a26817c793a1c17965388a4f345075d605ffd282a5a496cf92622926",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+   "oracle": "0x0d8b5888cd45cd83752700b0b364aed1d99667a9",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 118434197,
+   "tx": "0x32c7a406067a325501c0ddbc0efb634a74ab2f2a042473df3ce506636482316a"
+  },
+  {
+   "id": "0x54f3f301f3a45a9c3093269159a3163f321b3992a498829ed16c129d6927c31d",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+   "oracle": "0x8f726c7021745668b2b014cc0fb09b40de90d5d8",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "625000000000000000",
+   "block": 118434867,
+   "tx": "0xe71237b22c48753c0d57235e8616496c0e16b25afedc573419ef7fef75f39150"
+  },
+  {
+   "id": "0x6a3c410359177f0a921fc0990373c9ebb8703f079442c566e9d1b3a47dcbab09",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
+   "oracle": "0x35d43ff0da691d4b1b5dc4de658283612cb35673",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 118435367,
+   "tx": "0xc7d354da70e191b2811f8a0ea07ed9292c6a50d3007d869b83204e5ac5fa95c4"
+  },
+  {
+   "id": "0xb35a172b251c20798f57c94c00533f68c55d7b887980ea859c3f8327d7879e42",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x12f190a9f9d7d37a250758b26824b97ce941bf54",
+   "oracle": "0x4eb423ad51d9b63da3188fa1fd00fd307e09026b",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 118435861,
+   "tx": "0xe69124bc285734a907448d74a32c4b31a822d2b7b670b14da998763054147dac"
+  },
+  {
+   "id": "0x7508bd22c3b5623163666c34ef911c0bc36e36b4fce1a9093b7f22237e9016b0",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "oracle": "0xb245b8073ff100341b53458231e706b678a8acf8",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "770000000000000000",
+   "block": 118436360,
+   "tx": "0x4231bb5342e45757d661cbcd449c86acaff912939eb61187c57bfde87182c75e"
+  },
+  {
+   "id": "0x3d90dd6193dbf5953601ce6031caafcd1e233137efa9a62906c75631292c41eb",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
+   "oracle": "0x6195201dd27ca0110b199bdbe9461d28f1dcf468",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 121606027,
+   "tx": "0xec3eb48b7020d0073ffbd53d9bd1ad4bd79a917fbb3efe453d3acba5af6b7313"
+  },
+  {
+   "id": "0x6ce244a2d3fcbc0231ec26119e5883c09ed79544307eaf21cd581a595c13bc5e",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4",
+   "oracle": "0x230f13719993a91a38e1cdcdb0b3688b4b24bdd8",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 135741824,
+   "tx": "0x715fe798f7ab8c554729dfe2a5151b7edcba310b92164d4676848386d9f06178"
+  },
+  {
+   "id": "0x76ad12149760b4dd638220a8d702f7258018c16e497f49e2ddf0a9b0edc69216",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x22d8e3b004288da6da60195a17031eba47d537e7",
+   "oracle": "0xe5d901fc66c36196711f29404400b5afe2443903",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 135742922,
+   "tx": "0x47a5db110aababbfd78c95ba6f68a064734eaf048c283965e7a96d8c8eb82807"
+  },
+  {
+   "id": "0xc8e1b8cffff554fe119e0e714d0b7f0de2d563a2b062dcdb92ce825951a55eb6",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
+   "oracle": "0x1f96f2b78ce381b27f0e6362f1f53bc22e72291f",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 135743120,
+   "tx": "0xae858ff32ca10b4e81bed09e1b7849c437034fb5b1f4223fb412f126fde9e0d5"
+  },
+  {
+   "id": "0xefa571746ac2c941c6292e758f17dfbfdd8b7600f2fcd025ca5d170bfd406a98",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x999129f011665f03516186bbf1a61476bc531323",
+   "oracle": "0x673674b3407140ea6d4303baf968409e5cbd4a18",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 135743316,
+   "tx": "0x92f638f494ad3653147390e401e6979ec977e60da3d4af343ec2700877cf6d9e"
+  },
+  {
+   "id": "0xe0369bef2b0de287e93e5562fe84cd9341cae39385f2f2ac97bf6ac365b78989",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x677406e6d47a78dd9416cad79d93f8551282e5f6",
+   "oracle": "0x49134b3ad30231e446054bc4a4da5e929b0c8aa4",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 135743481,
+   "tx": "0x3e74552f3c5cf01d47476295939e04b0ea48e1cf75d202c24cb91b9eae4700f6"
+  },
+  {
+   "id": "0x5afbe0df526934767ff6dd92115a16854cdd70827e8f15b3d04a9bf43cd0f724",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0x9ceed531991d5c04c69a2497056c4b3e984bca4d",
+   "oracle": "0x8af818e001c12f951a2504a570127643bfdb6ecb",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 135743978,
+   "tx": "0x5f7a0c47b80c8423b613123763dd211995994ae6813f2a0b5910ab964a5894cd"
+  },
+  {
+   "id": "0x05e3b1a2a646a69fc0ceb1253ed0b719d41f77858c4cbe4392a0c822a7c314fa",
+   "loanToken": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "collateralToken": "0xd938e7a9dfc827151815f0caa2da82dca01de137",
+   "oracle": "0xbb5d8492b8ff592d2355b9c15f18f6c85eefa407",
+   "irm": "0x2bd3d5965b26b51814ac95127b2b80dd6ccc0fa1",
+   "lltv": "385000000000000000",
+   "block": 135744288,
+   "tx": "0x8d16a82986b7b7ef29911d72649d12b774b7178a92a85deb870c1c61f2ac602f"
+  }
+ ],
+ "stocks": [
+  {
+   "address": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+   "symbol": "AAPL",
+   "name": "Apple • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000c2425be3658540dd8e2424cbf3c5c649",
+   "block": 48276
+  },
+  {
+   "address": "0x05a3d1cd21d0c88145e82600e62e7e496e0f222b",
+   "symbol": "AMC",
+   "name": "AMC Entertainment • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000c40c1aabe3514588ae86defffe868021",
+   "block": 20948513
+  },
+  {
+   "address": "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc",
+   "symbol": "AMD",
+   "name": "AMD • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000086aeaac3c7d9422c90f6fd41aff0eaf7",
+   "block": 48278
+  },
+  {
+   "address": "0x12f190a9f9d7d37a250758b26824b97ce941bf54",
+   "symbol": "AMZN",
+   "name": "Amazon • Robinhood Token",
+   "uid": "0x000000000000000000000000000000004f508d5e2a7042299694d85c2f362ad2",
+   "block": 48288
+  },
+  {
+   "address": "0x47f93d52cbec7c6d2cfc080e154002370a60daea",
+   "symbol": "ASML",
+   "name": "ASML Holding NV • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000f6e013126d524981acc9df053b0c19ea",
+   "block": 46137
+  },
+  {
+   "address": "0x156e175dd063a8ce274c50654ef40e0032b3fbcf",
+   "symbol": "AVGO",
+   "name": "Broadcom • Robinhood Token",
+   "uid": "0x000000000000000000000000000000001bbb45628de84cb2917abd26680c7ab9",
+   "block": 48318
+  },
+  {
+   "address": "0xad25ac6c84d497db898fa1e8387bf6af3532a1c4",
+   "symbol": "BABA",
+   "name": "Alibaba • Robinhood Token",
+   "uid": "0x000000000000000000000000000000006ef9da606f504495ad7de6a7a58b87cd",
+   "block": 48262
+  },
+  {
+   "address": "0x822cc93ffd030293e9842c30bbd678f530701867",
+   "symbol": "BE",
+   "name": "Bloom Energy • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000d73a53e43ed744d4b5d42c5293ba51ad",
+   "block": 48283
+  },
+  {
+   "address": "0x9a7842eded60b0fe1e03eec342c82a397c821ed0",
+   "symbol": "BMNR",
+   "name": "BitMine Immersion Technologies • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000af62cef6d31544d1a0da8953101a42a2",
+   "block": 99357604
+  },
+  {
+   "address": "0xcbb95bbf36099d34da091dc6fa6f49efa257cee3",
+   "symbol": "CLSK",
+   "name": "CleanSpark • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000730835cf25474184af89c27075a82be1",
+   "block": 46127
+  },
+  {
+   "address": "0x677406e6d47a78dd9416cad79d93f8551282e5f6",
+   "symbol": "CMG",
+   "name": "Chipotle • Robinhood Token",
+   "uid": "0x000000000000000000000000000000007889ff29a84c4271817c600f87124c37",
+   "block": 132404721
+  },
+  {
+   "address": "0x6330d8c3178a418788df01a47479c0ce7ccf450b",
+   "symbol": "COIN",
+   "name": "Coinbase • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000970b46dbdece4ae4958a53815e62a85a",
+   "block": 48319
+  },
+  {
+   "address": "0x4ea005168d7f09a7a0ba9d1def21a479950e44c2",
+   "symbol": "COST",
+   "name": "Costco • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000e0e44220991548d0b030699e3062c2a7",
+   "block": 48316
+  },
+  {
+   "address": "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5",
+   "symbol": "CRCL",
+   "name": "Circle Internet Group • Robinhood Token",
+   "uid": "0x000000000000000000000000000000005047f8f8a1a34a9ebee52a4155570807",
+   "block": 48280
+  },
+  {
+   "address": "0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3",
+   "symbol": "CRWV",
+   "name": "CoreWeave • Robinhood Token",
+   "uid": "0x000000000000000000000000000000007f48cdbfaced4ff4b34fbc832f449c33",
+   "block": 48282
+  },
+  {
+   "address": "0x9ceed531991d5c04c69a2497056c4b3e984bca4d",
+   "symbol": "DASH",
+   "name": "DoorDash • Robinhood Token",
+   "uid": "0x000000000000000000000000000000003205327c389a4439a7f2b64b1737e5dc",
+   "block": 132404746
+  },
+  {
+   "address": "0x941ae714ec6d8130c7b75d67160ca08f1e7d11dd",
+   "symbol": "DELL",
+   "name": "Dell • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000014eaef73a2c44d62b7952cfd0a44ff51",
+   "block": 48222
+  },
+  {
+   "address": "0x1d11f0496982706c5e14a514d4e79f2e6bde4516",
+   "symbol": "DJT",
+   "name": "Trump Media & Technology Group • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000d8a566c761e845fc8adffb9b2295c3ee",
+   "block": 20946859
+  },
+  {
+   "address": "0x999129f011665f03516186bbf1a61476bc531323",
+   "symbol": "DPZ",
+   "name": "Domino's Pizza • Robinhood Token",
+   "uid": "0x000000000000000000000000000000006022b7cc35af493aa7572be40ac6730c",
+   "block": 132404695
+  },
+  {
+   "address": "0x7f0abef0c07280f82c6a08ead09ded6bae2c13fc",
+   "symbol": "EWY",
+   "name": "iShares MSCI South Korea fund • Robinhood Token",
+   "uid": "0x000000000000000000000000000000008a8710f26e424b2dbc1f6b5de9f267b8",
+   "block": 48265
+  },
+  {
+   "address": "0x25c288e6d899b9bc30160965ad9644c67e73be0c",
+   "symbol": "F",
+   "name": "Ford Motor • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000952cedaaab6e4593b884e68a4efbf481",
+   "block": 48267
+  },
+  {
+   "address": "0xc9a981fee1f9dec688bb123ccdecc63d0debfc4e",
+   "symbol": "GLD",
+   "name": "SPDR Gold Trust • Robinhood Token",
+   "uid": "0x000000000000000000000000000000001db61e88b20b481093c556e4d07195b5",
+   "block": 20947470
+  },
+  {
+   "address": "0x1b0e319c6a659f002271b69db8a7df2f911c153e",
+   "symbol": "GME",
+   "name": "GameStop • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000c5ac9420091c4f9eb3ff1fdd1d2b60c6",
+   "block": 48258
+  },
+  {
+   "address": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+   "symbol": "GOOGL",
+   "name": "Alphabet Class A • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000053b69e2076884cc9ae2ada9bc7095df3",
+   "block": 48284
+  },
+  {
+   "address": "0xccee82fe024c36fa15e1005ede3e9e4787e23d09",
+   "symbol": "HIMS",
+   "name": "Hims & Hers Health • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000e56a9632bdd64f7ea0745b48971ad047",
+   "block": 20950062
+  },
+  {
+   "address": "0x980dcf6766fa79f5cf0c4aadb3ab477ff15a9619",
+   "symbol": "IBM",
+   "name": "IBM • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000c0d3fe37e35240d1a0f311a07e2b9fc4",
+   "block": 20949463
+  },
+  {
+   "address": "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681",
+   "symbol": "INTC",
+   "name": "Intel • Robinhood Token",
+   "uid": "0x000000000000000000000000000000002eb75a2c20d7423881b4f812c27d0abe",
+   "block": 48286
+  },
+  {
+   "address": "0x558378e000d634a36593e338ebacdd6207640efe",
+   "symbol": "IONQ",
+   "name": "IonQ • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000b6f6e756b7ff46b88238c18d0bc07fd4",
+   "block": 46133
+  },
+  {
+   "address": "0xd938e7a9dfc827151815f0caa2da82dca01de137",
+   "symbol": "KO",
+   "name": "Coca-Cola • Robinhood Token",
+   "uid": "0x000000000000000000000000000000004733758f865044fdac142ebea8869581",
+   "block": 132404613
+  },
+  {
+   "address": "0x8005d266423c7ea827372c9c864491e5786600ea",
+   "symbol": "LLY",
+   "name": "Eli Lilly • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000ac7debdd1135468e9b6a35678f81bb28",
+   "block": 48260
+  },
+  {
+   "address": "0x4e62068525ab11fe768e29dfd00ef909b9803016",
+   "symbol": "LULU",
+   "name": "Lululemon • Robinhood Token",
+   "uid": "0x000000000000000000000000000000005b0a57398f2f4322b011fb98da1f785f",
+   "block": 46124
+  },
+  {
+   "address": "0x2fdaa4604f10f4ae7f66fa48a174bcd25b1ece20",
+   "symbol": "MCD",
+   "name": "McDonald's • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000443f25aca2614eb4b1a6b3fb4fe4621d",
+   "block": 99358171
+  },
+  {
+   "address": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+   "symbol": "META",
+   "name": "Meta Platforms • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000343e7beca03644bcba2e50b8236784f5",
+   "block": 48281
+  },
+  {
+   "address": "0x22d8e3b004288da6da60195a17031eba47d537e7",
+   "symbol": "MNST",
+   "name": "Monster • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000023596b9226664920b6e829bfe8c604d1",
+   "block": 132404640
+  },
+  {
+   "address": "0x43b07d15ce533bec5476d70c22a78a1b2b662155",
+   "symbol": "MRNA",
+   "name": "Moderna • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000645f1b5c9e1a4a0e8fa96d05e16df733",
+   "block": 20946697
+  },
+  {
+   "address": "0xe93237c50d904957cf27e7b1133b510c669c2e74",
+   "symbol": "MSFT",
+   "name": "Microsoft • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000307bb0113ca54f93adf80f4ff2bf681a",
+   "block": 48275
+  },
+  {
+   "address": "0xec262a75e413fafd0df80480274532c79d42da09",
+   "symbol": "MSTR",
+   "name": "Strategy Inc. • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000c91ba6e57a1c493f99cae2174e43c86e",
+   "block": 48238
+  },
+  {
+   "address": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
+   "symbol": "MU",
+   "name": "Micron Technology • Robinhood Token",
+   "uid": "0x000000000000000000000000000000007757415150a94b50a879cdc04dc90664",
+   "block": 48292
+  },
+  {
+   "address": "0x9d9c6684f596f66a64c030b93a886d51fd4d7931",
+   "symbol": "NBIS",
+   "name": "Nebius Group • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000994b82ab24514d439fccc87156df35f9",
+   "block": 48266
+  },
+  {
+   "address": "0xe0444ef8bf4ed74f74fd73686e2ddf4c1c5591e8",
+   "symbol": "NFLX",
+   "name": "Netflix • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000500f14b2a92f44d6998e0e2b9cc9387e",
+   "block": 48218
+  },
+  {
+   "address": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
+   "symbol": "NVDA",
+   "name": "NVIDIA • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000915f477416294f5099a5e0e09f327ce5",
+   "block": 45898
+  },
+  {
+   "address": "0xb0992820e760d836549ba69bc7598b4af75dee03",
+   "symbol": "ORCL",
+   "name": "Oracle • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000be23b7c535e841a3b1bae97bc0166eae",
+   "block": 48289
+  },
+  {
+   "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+   "symbol": "PEACH_DEFI_1",
+   "name": "PEACH_DEFI_1 • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000c7329b9bb5d442f1b4d30c5fcdee91e5",
+   "block": 58748161
+  },
+  {
+   "address": "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4",
+   "symbol": "PEP",
+   "name": "PepsiCo • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000fd948b9231954142bd40ef958464c9ac",
+   "block": 132404585
+  },
+  {
+   "address": "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a",
+   "symbol": "PLTR",
+   "name": "Palantir Technologies • Robinhood Token",
+   "uid": "0x000000000000000000000000000000007454a90b4aab491389ce9fa3c485de42",
+   "block": 48285
+  },
+  {
+   "address": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+   "symbol": "QQQ",
+   "name": "Invesco QQQ • Robinhood Token",
+   "uid": "0x000000000000000000000000000000002470b933c52d47ccad017ed9ee80c9ed",
+   "block": 48287
+  },
+  {
+   "address": "0xf0c4bf4c582cb3836e98394b1d4e7b7281101be8",
+   "symbol": "RBLX",
+   "name": "Roblox • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000eed533334fe84ce08253d5b1dcff7373",
+   "block": 48271
+  },
+  {
+   "address": "0x05b37fb53a299a1b874a619e1c4c404d52c36f4c",
+   "symbol": "RDDT",
+   "name": "Reddit • Robinhood Token",
+   "uid": "0x000000000000000000000000000000003bc66ed8f2314091a365604b4c01aef5",
+   "block": 46131
+  },
+  {
+   "address": "0x284358abc07f9359f19f4b5b4ac91901be2597ba",
+   "symbol": "RGTI",
+   "name": "Rigetti Computing • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000031a6c09d095b4d49b4155de0040da68f",
+   "block": 48231
+  },
+  {
+   "address": "0xb1bf26c1d20ff267a4f93550d1e0d06ac40a114b",
+   "symbol": "RIVN",
+   "name": "Rivian Automotive • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000c4aa88df91204d23a4ff43cd0768298d",
+   "block": 48224
+  },
+  {
+   "address": "0x3b14c39e89d60d627b42a1a4ca45b5bb45fc12e2",
+   "symbol": "RKLB",
+   "name": "Rocket Lab Corporation • Robinhood Token",
+   "uid": "0x000000000000000000000000000000007cacd0cd4c0547d480e89459e648592b",
+   "block": 48234
+  },
+  {
+   "address": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
+   "symbol": "SBUX",
+   "name": "Starbucks • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000078b1ab9999874aa58152635cb7110fcd",
+   "block": 132404666
+  },
+  {
+   "address": "0x92fd66527192e3e61d4ddd13322aa222de86f9b5",
+   "symbol": "SGOV",
+   "name": "iShares 0-3 Month Treasury Bond • Robinhood Token",
+   "uid": "0x000000000000000000000000000000005f7e82ad6e4c4b60ba76497863fe4a67",
+   "block": 48290
+  },
+  {
+   "address": "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f",
+   "symbol": "SLV",
+   "name": "iShares Silver Trust • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000ddf030d4e25046cab85b3d8c7cd86553",
+   "block": 48279
+  },
+  {
+   "address": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
+   "symbol": "SNDK",
+   "name": "Sandisk Corporation • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000046e46cc63fe842ebbdfe6187bda403d6",
+   "block": 48293
+  },
+  {
+   "address": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "symbol": "SPCX",
+   "name": "SpaceX • Robinhood Token",
+   "uid": "0x000000000000000000000000000000001aa9c9cc0bf34c5e95cfe7168463d310",
+   "block": 58487
+  },
+  {
+   "address": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+   "symbol": "SPY",
+   "name": "SPDR S&P 500 ETF Trust • Robinhood Token",
+   "uid": "0x000000000000000000000000000000001c6f27a62789417d8ed359ed3c2d3da1",
+   "block": 48294
+  },
+  {
+   "address": "0x322f0929c4625ed5bad873c95208d54e1c003b2d",
+   "symbol": "TSLA",
+   "name": "Tesla • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000cfece3244ea34bb29414dd9488b32d9f",
+   "block": 34767
+  },
+  {
+   "address": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa",
+   "symbol": "TSM",
+   "name": "Taiwan Semiconductor Manufacturing • Robinhood Token",
+   "uid": "0x000000000000000000000000000000002e890a0884474abd86ba66b19722e827",
+   "block": 48257
+  },
+  {
+   "address": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
+   "symbol": "TTEQ",
+   "name": "T. Rowe Price Exchange-Traded Funds, Inc. T. Rowe Price Technology ETF • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000b5767684825546948ea9ae3eb3efc4b7",
+   "block": 116109208
+  },
+  {
+   "address": "0x5e81213613b6b86eab4c6c50d718d34359459786",
+   "symbol": "TTWO",
+   "name": "Take-Two Interactive Software • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000032d0504fcc1a48ff8ac9b29185578559",
+   "block": 46123
+  },
+  {
+   "address": "0xd917b029c761d264c6a312bbbcda868658ef86a6",
+   "symbol": "USAR",
+   "name": "USA Rare Earth • Robinhood Token",
+   "uid": "0x0000000000000000000000000000000051d8408eb0484cb6bd003337551fddd5",
+   "block": 48291
+  },
+  {
+   "address": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+   "symbol": "USO",
+   "name": "United States Oil Fund • Robinhood Token",
+   "uid": "0x00000000000000000000000000000000949bd039a8ae465d9cf9336068188b55",
+   "block": 48277
+  }
+ ],
+ "loanTokens": [
+  {
+   "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "symbol": "USDG",
+   "decimals": 6,
+   "name": "Global Dollar"
+  },
+  {
+   "address": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+   "symbol": "WETH",
+   "decimals": 18,
+   "name": "WETH"
+  }
+ ]
+}
