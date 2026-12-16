@@ -133,7 +133,7 @@ export default async function EvidencePage() {
       <section className="grid gap-3" data-testid="team-txs">
         <h2 className="cx-h2">Team transactions</h2>
         {rows.length === 0 ? (
-          <p className="cx-note">None yet. The prepared team transactions are sent only after the deploy; each one appears here with the gas read from its receipt.</p>
+          <p className="cx-note">None yet. Each team transaction appears here with the gas read from its receipt once it is sent.</p>
         ) : (
           <div className="cx-table-card overflow-x-auto">
             <table className="cx-table min-w-[720px]">

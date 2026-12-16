@@ -2,7 +2,7 @@
 
 Robinhood stock tokens (TSLA, NVDA, SPY and dozens more) already back hundreds of Morpho Blue lending markets on Robinhood Chain. Each market has its own liquidation loan-to-value, its own oracle and its own liquidity, and comparing them meant opening markets one by one and reading contracts to find out what an oracle actually prices from. COLLATRA reads every Morpho market that takes an official stock token as collateral, checks each oracle against the Chainlink feeds published for that stock, and lays the result out per stock in one table.
 
-Where can you borrow against TSLA on Robinhood Chain, at what loan-to-value, priced by which oracle? COLLATRA reads every lending market and puts the answer in one table.
+Where can you borrow against TSLA on Robinhood Chain, at what loan-to-value, priced by which oracle? COLLATRA reads every Morpho market that takes an official stock token as collateral and puts the answer in one table.
 
 ## Read this before anything else
 
@@ -10,8 +10,8 @@ This repository is the working code behind https://collatra.xyz.
 
 - **What runs today:** the collateral matrix (per stock: markets, liquidation LTV, oracle category, borrowable liquidity, amount borrowed, borrow and supply APY), a page per stock and per market with the oracle detail, an oracle list, and a one-click "Read markets now" button that makes your own browser read every market of a stock from the chain and compare it with the page. No wallet is needed for any of it.
 - **Live data:** everything is read from Robinhood Chain with `eth_call` and event logs: Morpho Blue `market()` and `idToMarketParams()`, each oracle's `price()` and feed getters, Morpho's oracle factory, Chainlink feeds (published list from Chainlink's own directory, every address confirmed on chain), and each market's rate model. USD values use Chainlink's USDG / USD and ETH / USD feeds.
-- **The contract:** `CollatraRecorder` lets anyone write a market's state (LTV, totals, oracle price, first base feed answer) on chain as a `Snapshot` event, one per market per hour. It is written and tested but **not deployed yet**, so no snapshot exists on chain yet; the record buttons stay disabled until its address is published.
-- **Planned, not built:** daily snapshots of every stock market by a keeper (the script is in `keeper/`, it runs only after deploy), other lending protocols, history charts, and the token features (Concept).
+- **The contract:** `CollatraRecorder` lets anyone write a market's state (LTV, totals, oracle price, first base feed answer) on chain as a `Snapshot` event, one per market per hour. It is deployed on Robinhood Chain at `0x22e5f163c6e4b09eb7c9833e5bff5679113eecc0` (block 139619325) and its source is verified on Blockscout. Anyone can record a market from its page with their own wallet; the site counts snapshots from the contract's events and shows none until the first one is sent.
+- **Planned, not built:** daily snapshots of every stock market by a keeper (the script is in `keeper/`; it starts once the owner funds a keeper key with ETH for gas), other lending protocols, history charts, and the token features (Concept).
 - **Not claimed:** data, not advice. No market is recommended. A published feed, a matching price or a high LTV is a fact about a market, not a safety guarantee. $COLLATRA has no promised value.
 
 ## Layout
@@ -50,7 +50,7 @@ The mainnet fork suite runs only when `COLLATRA_FORK_URL` points at a Robinhood 
 
 ### What was checked for this snapshot
 
-13 Dec 2026 (UTC), Node.js 25.8.2, forge 1.5.1: `npm run typecheck` exit 0; `npm test` 48 pass / 0 fail; `npm run build` 24 routes; `forge test` 26 passed (23 unit including 2 fuzz tests at 512 runs, 3 invariants), 7 fork tests passed against Robinhood Chain through a local RPC relay. `verify-deployment` passed all 9 checks against a deployment on a local fork of Robinhood Chain (anvil, chain id 4663). The browser end-to-end run (`scripts/e2e-browser.mjs`: injected test wallet on the same local fork, Chrome through Playwright) passed 49 of 49 checks: page width 360 to 1440 before and after connecting, the wallet dialog, adding the chain, the account menu, the in-browser read of every NVDA market, the dry run, a real `record` confirmed on the fork, the second record in the same hour refused before the wallet opens, and disconnect. Not run: anything on mainnet (the contract is not deployed), and the keeper against a full fork (the public RPC keeps only recent state, so a long fork run loses state partway).
+13 Dec 2026 (UTC), Node.js 25.8.2, forge 1.5.1: `npm run typecheck` exit 0; `npm test` 48 pass / 0 fail; `npm run build` 24 routes; `forge test` 26 passed (23 unit including 2 fuzz tests at 512 runs, 3 invariants), 7 fork tests passed against Robinhood Chain through a local RPC relay. `verify-deployment` passed all 9 checks against a deployment on a local fork of Robinhood Chain (anvil, chain id 4663). The browser end-to-end run (`scripts/e2e-browser.mjs`: injected test wallet on the same local fork, Chrome through Playwright) passed 49 of 49 checks: page width 360 to 1440 before and after connecting, the wallet dialog, adding the chain, the account menu, the in-browser read of every NVDA market, the dry run, a real `record` confirmed on the fork, the second record in the same hour refused before the wallet opens, and disconnect. 16 Dec 2026: after the mainnet deploy, `verify-deployment` passed all 10 checks against `0x22e5f163c6e4b09eb7c9833e5bff5679113eecc0` (the 10th compares `src/config/contracts.ts`), and the runtime code read from the chain equals this build's runtime code with the 9 immutable slots masked. Not run: a mainnet `record` (none sent yet), and the keeper against a full fork (the public RPC keeps only recent state, so a long fork run loses state partway).
 
 ## Look at the site
 
@@ -66,17 +66,19 @@ Open http://localhost:7220. Everything works with no configuration: the site rea
 
 | Contract | Address | Explorer |
 |---|---|---|
-| CollatraRecorder | not deployed yet | — |
+| CollatraRecorder | `0x22e5f163c6e4b09eb7c9833e5bff5679113eecc0` | [Blockscout (source verified)](https://robinhoodchain.blockscout.com/address/0x22e5f163c6e4b09eb7c9833e5bff5679113eecc0?tab=contract) |
+
+Deployed in block 139619325, transaction [`0xdfde95ad8b3f1b89e7b0d78166cd979149724941584b4f217a694c27d319ab43`](https://robinhoodchain.blockscout.com/tx/0xdfde95ad8b3f1b89e7b0d78166cd979149724941584b4f217a694c27d319ab43).
 
 `record(id)` reads one Morpho market (it must exist and its collateral must be an official stock token: the stock-token proxy code hash plus Robinhood's factory naming that address for the token's uid), calls the oracle's `price()` with a 300,000 gas cap and the first base feed's `latestRoundData()` with a 60,000 gas cap, and emits `Snapshot` (and `FeedRead`). `recordMany(ids)` does up to 64 at once and skips what it cannot record. One snapshot per market per hour of block time. A failing oracle is recorded as "no price", never as a number. The contract has no owner, no admin, no fee, no pause, no upgrade and holds no funds. Constructor arguments: Morpho Blue `0x9d53d5e3bd5e8d4cbfa6db1ca238aea02e651010`, stock-token factory `0x4783c67b63de2b358ac5951a7d41f47a38f3c046`, Morpho Chainlink oracle factory `0xb7c16f6f8cf531447bf27ca7220f981e79c9cdf2`, reference stock token NVDA `0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec`.
 
 ## Verify a deployment
 
 ```
-npm run verify-deployment -- --recorder 0x… --tx 0x…
+npm run verify-deployment -- --recorder 0x22e5f163c6e4b09eb7c9833e5bff5679113eecc0 --tx 0xdfde95ad8b3f1b89e7b0d78166cd979149724941584b4f217a694c27d319ab43
 ```
 
-The script checks the chain id, that the creation transaction carries exactly this repository's creation code plus the four constructor arguments, the immutables and fixed rules read back from the contract, `isStockToken` on a stock and a non-stock token, and that the contract holds no ETH. It prints PASS or FAIL per check. `VERIFY_RPC_URL` may point it at any RPC.
+The script checks the chain id, that the creation transaction carries exactly this repository's creation code plus the four constructor arguments, the immutables and fixed rules read back from the contract, `isStockToken` on a stock and a non-stock token, that the contract holds no ETH, and that `src/config/contracts.ts` names the same address, block and transaction. It prints PASS or FAIL per check and exits 0 only when all pass. `VERIFY_RPC_URL` may point it at any RPC.
 
 ## Add the network to your wallet
 

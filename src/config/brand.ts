@@ -35,7 +35,7 @@ export const BRAND = {
   /** Token name as the owner wrote it ("collatra"), shown with the brand spelling. */
   tokenName: "COLLATRA",
   slogan:
-    "Where can you borrow against TSLA on Robinhood Chain, at what loan-to-value, priced by which oracle? COLLATRA reads every lending market and puts the answer in one table.",
+    "Where can you borrow against TSLA on Robinhood Chain, at what loan-to-value, priced by which oracle? COLLATRA reads every Morpho market that takes an official stock token as collateral and puts the answer in one table.",
   /** Short line under the hero wordmark. */
   heroLine: "The collateral table for stock tokens on Robinhood Chain",
   tagline:

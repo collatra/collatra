@@ -2,15 +2,15 @@ import { isAddress } from "@/config/brand";
 
 /*
  * CollatraRecorder on Robinhood Chain. Address, deploy block and deploy transaction live here (one place); every page,
- * /api/proof and llms.txt read them. Empty until the owner deploys from the local /deploy page.
+ * /api/proof and llms.txt read them. Deployed 16 Dec 2026.
  *
  * Constructor (fixed at deploy): Morpho Blue, Robinhood's stock-token factory, Morpho's Chainlink oracle factory and NVDA as
  * the reference stock token. No owner, no admin, no fee, no pause, no upgrade. One snapshot per market per hour of block time.
  */
 export const DEPLOYED = {
-  recorder: "" as string,
-  deployBlock: 0,
-  deployTx: "" as string,
+  recorder: "0x22e5f163c6e4b09eb7c9833e5bff5679113eecc0" as string,
+  deployBlock: 139619325,
+  deployTx: "0xdfde95ad8b3f1b89e7b0d78166cd979149724941584b4f217a694c27d319ab43" as string,
 };
 
 /** Local end-to-end runs (anvil, RPC on 127.0.0.1) may point the site at their own deployment. Ignored on any other RPC. */

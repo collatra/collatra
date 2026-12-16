@@ -1,5 +1,6 @@
 import { Block, TextPage } from "@/components/site/Prose";
 import { pageMeta } from "@/lib/seo";
+import { recorderLive } from "@/config/contracts";
 
 export const metadata = pageMeta({
   path: "/roadmap",
@@ -16,11 +17,11 @@ export default function RoadmapPage() {
       <Block title="Stage 1: the matrix" tag={<Live />}>
         <p>
           Every Morpho Blue market with official stock-token collateral, per stock; market and oracle detail; the oracle check against
-          Chainlink&apos;s published feeds; the one-click browser read; the CollatraRecorder contract (written and tested, deploy pending).
+          Chainlink&apos;s published feeds; the one-click browser read; the CollatraRecorder contract ({recorderLive() ? "deployed on Robinhood Chain; anyone can record a market from its page" : "written and tested, deploy pending"}).
         </p>
       </Block>
       <Block title="Daily snapshots of every stock market" tag={<Planned />}>
-        <p>A keeper calls recordMany once a day for all stock-collateral markets, so each market has a public history. The script exists in the source; it runs only after the contract is deployed and the owner funds a key with ETH for gas.</p>
+        <p>A keeper calls recordMany once a day for all stock-collateral markets, so each market has a public history. {recorderLive() ? "The script exists in the source and the contract is live; the keeper starts once the owner funds its key with ETH for gas." : "The script exists in the source; it runs only after the contract is deployed and the owner funds a key with ETH for gas."}</p>
       </Block>
       <Block title="Other lending protocols" tag={<Planned />}>
         <p>Further lending markets on Robinhood Chain that accept stock tokens, read the same way, in the same table.</p>
