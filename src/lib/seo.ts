@@ -3,7 +3,7 @@ import { BRAND, CHAIN, DOMAIN_LIVE, hasGithub } from "@/config/brand";
 import { recorderSentence } from "@/config/contracts";
 
 /** Share image version: bump when src/app/opengraph-image.jpg changes. */
-export const OG_V = "2152a882";
+export const OG_V = "f91ffe47";
 export const OG_ALT = `${BRAND.name}: every Morpho market on ${CHAIN.name} that takes a stock token as collateral, with its loan-to-value, oracle and liquidity.`;
 
 export const HOME_TITLE = `${BRAND.name} | Borrow against stock tokens on ${CHAIN.name}: LTV, oracle, liquidity`;

@@ -10,7 +10,7 @@ const CA: string = "TBA";
  * instead of redirecting to a domain that does not serve the site.
  * 14 Dec 2026: collatra.xyz is not registered yet (NXDOMAIN, whois not found), so false. The lead flips it once the host serves the site.
  */
-export const DOMAIN_LIVE = false;
+export const DOMAIN_LIVE = true;
 
 export const isAddress = (v: string): v is `0x${string}` => /^0x[0-9a-fA-F]{40}$/.test(v);
 

@@ -7,7 +7,7 @@
 //   public/brand/collatra-logo.webp        the owner's square logo, 1024 px (from <square.jpg>)
 //   public/brand/collatra-banner.webp      the owner's 3:1 banner, 1500x500 (from <banner.jpg>)
 //   src/app/icon.png, src/app/apple-icon.png, src/app/favicon.ico (16/32/48), the mark on the site's dark tile
-//   src/app/opengraph-image.jpg         the share image: the owner's banner art (mark + wordmark) with the slogan drawn below
+//   src/app/opengraph-image.jpg         the share image: the owner's mark, the wordmark and the question the site answers
 // and writes OG_V in src/lib/seo.ts (first 8 hex of the share image's sha256) for cache busting.
 import sharp from "sharp";
 import { createHash } from "node:crypto";
@@ -63,7 +63,7 @@ writeFileSync(p("public/brand/collatra-mark.webp"), await sharp(square).resize(5
 if (squareSrc) writeFileSync(p("public/brand/collatra-logo.webp"), await sharp(readFileSync(squareSrc)).resize(1024, 1024).webp({ quality: 88 }).toBuffer());
 if (bannerSrc) writeFileSync(p("public/brand/collatra-banner.webp"), await sharp(readFileSync(bannerSrc)).resize(1500, 500).webp({ quality: 86 }).toBuffer());
 
-// App icons: the mark on the site's dark tile, about 72 % of the tile (86 % at 16 and 32 px, so the F stays readable).
+// App icons: the mark on the site's dark tile, about 72 % of the tile (86 % at 16 and 32 px, so the C stays readable).
 const tile = async (size) =>
   sharp({ create: { width: size, height: size, channels: 4, background: NIGHT } })
     .composite([{ input: await sharp(square).resize(Math.round(size * (size <= 32 ? 0.86 : 0.72)), Math.round(size * (size <= 32 ? 0.86 : 0.72))).png().toBuffer(), gravity: "center" }])
@@ -92,22 +92,28 @@ sizes.forEach((s, i) => {
 });
 writeFileSync(p("src/app/favicon.ico"), Buffer.concat([head, ...pngs]));
 
-// Share image 1200x630: the centre of the owner's banner (mark + wordmark) on top, the slogan drawn below.
+// Share image 1200x630: the dark-blue field of the first share image with the owner's mark, the wordmark and the question the
+// site answers. No number, no address.
 let ogBuf = null;
-if (bannerSrc) {
-  const art = await sharp(readFileSync(bannerSrc)).resize(1200, 400).extract({ left: 0, top: 30, width: 1200, height: 330 }).png().toBuffer();
-  const text = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300">
-  <text x="600" y="70" text-anchor="middle" font-family="Manrope, Helvetica, Arial, sans-serif" font-weight="700" font-size="48" fill="#ffffff">Borrow against TSLA on Robinhood Chain?</text>
-  <text x="600" y="130" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#b2b3b6">Every Morpho market that takes a stock token as collateral, in one table.</text>
-  <text x="600" y="200" text-anchor="middle" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="22" fill="#a8cfe0">loan-to-value · oracle · liquidity · rate · Data, not advice</text>
+{
+  const sans = "Manrope, Helvetica Neue, Arial, sans-serif";
+  const field = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+  <defs>
+    <radialGradient id="a" cx="78%" cy="70%" r="55%"><stop offset="0" stop-color="#3f63e0" stop-opacity=".75"/><stop offset="1" stop-color="#3f63e0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx="62%" cy="18%" r="50%"><stop offset="0" stop-color="#2b2a8f" stop-opacity=".9"/><stop offset="1" stop-color="#2b2a8f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="c" cx="95%" cy="100%" r="45%"><stop offset="0" stop-color="#3a93bd" stop-opacity=".55"/><stop offset="1" stop-color="#3a93bd" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#01040e"/>
+  <rect width="1200" height="630" fill="url(#b)"/><rect width="1200" height="630" fill="url(#a)"/><rect width="1200" height="630" fill="url(#c)"/>
+  <text x="182" y="146" font-family="${sans}" font-weight="700" font-size="60" fill="#ffffff" letter-spacing="1">collatra</text>
+  <text x="80" y="300" font-family="${sans}" font-weight="700" font-size="48" fill="#ffffff">Borrow against TSLA on Robinhood Chain?</text>
+  <text x="80" y="372" font-family="${sans}" font-size="30" fill="#b2b3b6">Every Morpho market that takes a stock token as collateral:</text>
+  <text x="80" y="414" font-family="${sans}" font-size="30" fill="#b2b3b6">loan-to-value, oracle, liquidity and rate, in one table.</text>
+  <rect x="80" y="486" width="300" height="56" rx="28" fill="#2f68f5"/>
+  <text x="230" y="522" text-anchor="middle" font-family="${sans}" font-weight="700" font-size="22" fill="#ffffff">Data, not advice</text>
 </svg>`;
-  ogBuf = await sharp({ create: { width: 1200, height: 630, channels: 3, background: "#000000" } })
-    .composite([
-      { input: art, top: 0, left: 0 },
-      // Fade the banner's background shapes into black so its bottom edge leaves no seam.
-      { input: Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140"><defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000"/></linearGradient></defs><rect width="1200" height="140" fill="url(#f)"/></svg>`), top: 190, left: 0 },
-      { input: Buffer.from(text), top: 330, left: 0 },
-    ])
+  ogBuf = await sharp(Buffer.from(field))
+    .composite([{ input: await sharp(square).resize(84, 84).png().toBuffer(), top: 84, left: 80 }])
     .jpeg({ quality: 88 })
     .toBuffer();
   writeFileSync(p("src/app/opengraph-image.jpg"), ogBuf);
