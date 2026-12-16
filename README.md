@@ -6,7 +6,7 @@ Where can you borrow against TSLA on Robinhood Chain, at what loan-to-value, pri
 
 ## Read this before anything else
 
-This repository is the working code behind https://collatra.xyz.
+This repository (https://github.com/collatra/collatra) is the working code behind https://collatra.xyz. Project updates are posted on X at https://x.com/collatra.
 
 - **What runs today:** the collateral matrix (per stock: markets, liquidation LTV, oracle category, borrowable liquidity, amount borrowed, borrow and supply APY), a page per stock and per market with the oracle detail, an oracle list, and a one-click "Read markets now" button that makes your own browser read every market of a stock from the chain and compare it with the page. No wallet is needed for any of it.
 - **Live data:** everything is read from Robinhood Chain with `eth_call` and event logs: Morpho Blue `market()` and `idToMarketParams()`, each oracle's `price()` and feed getters, Morpho's oracle factory, Chainlink feeds (published list from Chainlink's own directory, every address confirmed on chain), and each market's rate model. USD values use Chainlink's USDG / USD and ETH / USD feeds.
@@ -127,7 +127,7 @@ Fork the repository, branch from `main`, and run `npm run typecheck`, `npm test`
 
 ## Security
 
-Please do not open a public issue for a suspected vulnerability. Use GitHub private vulnerability reporting: open the **Security** tab of this repository and choose **Report a vulnerability** (fallback: security@collatra.xyz). The contract, the API routes, the read relay and transaction building are in scope; wallets, RPC providers, explorers, Morpho, oracles and launchpads are not. There is no bug bounty.
+Please do not open a public issue for a suspected vulnerability. Use GitHub private vulnerability reporting: open the **Security** tab of this repository (https://github.com/collatra/collatra/security) and choose **Report a vulnerability** (fallback: security@collatra.xyz). The contract, the API routes, the read relay and transaction building are in scope; wallets, RPC providers, explorers, Morpho, oracles and launchpads are not. There is no bug bounty.
 
 ## Notices and license
 

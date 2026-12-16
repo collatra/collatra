@@ -8,7 +8,7 @@ const CA: string = "TBA";
 /**
  * True once the domain serves this site. While false, pages carry noindex and a production *.vercel.app host is served as is
  * instead of redirecting to a domain that does not serve the site.
- * 14 Dec 2026: collatra.xyz is not registered yet (NXDOMAIN, whois not found), so false. The lead flips it once the host serves the site.
+ * 15 Dec 2026: collatra.xyz serves the site, so true.
  */
 export const DOMAIN_LIVE = true;
 
@@ -21,8 +21,8 @@ const SLUG = "collatra";
 /** Shown upper case everywhere. The only place the ticker is written. */
 const TICKER = "COLLATRA";
 const DOMAIN = "collatra.xyz";
-/** X account of the project. Empty (the order gave only https://x.com/ on 14 Dec 2026) hides X links, twitter:site and sameAs. */
-const X_HANDLE: string = "";
+/** X account of the project (owner, 16 Dec 2026). Empty hides X links, twitter:site and sameAs. */
+const X_HANDLE: string = "collatra";
 
 export const BRAND = {
   name: NAME,
@@ -46,8 +46,8 @@ export const BRAND = {
   x: X_HANDLE ? `https://x.com/${X_HANDLE}` : "",
   hasX: X_HANDLE.length > 0,
   xHandle: X_HANDLE ? `@${X_HANDLE}` : "",
-  /** Public source repository. Empty (none yet on 12 Dec 2026) hides the footer link, sameAs, llms.txt and /api/proof source. */
-  github: "" as string,
+  /** Public source repository (owner, 16 Dec 2026). Empty hides the footer link, sameAs, llms.txt and /api/proof source. */
+  github: "https://github.com/collatra/collatra" as string,
   /** Fallback address for private security reports. */
   securityEmail: `security@${DOMAIN}`,
   ca: CA,
