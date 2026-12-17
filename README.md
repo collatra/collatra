@@ -102,7 +102,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$COLLATRA is the COLLATRA token on Robinhood Chain. Contract address: announced on https://collatra.xyz at launch. It has no promised value. Token features (alerts on new markets and liquidity changes, a history API) are a Concept, not built; the matrix stays free.
+$COLLATRA is the COLLATRA token on Robinhood Chain. Contract address on Robinhood Chain: `0xc935511e6f2a82befa3aa2003db19dac7a32b35f`, the only one (also on https://collatra.xyz/token). It has no promised value. Token features (alerts on new markets and liquidity changes, a history API) are a Concept, not built; the matrix stays free.
 
 ## Deploy your own
 

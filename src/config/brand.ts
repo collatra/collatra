@@ -3,7 +3,7 @@
 // and every explorer link derive from it. Anything that is not a 0x + 40 hex address is treated as "not launched yet".
 
 /** Contract address of $COLLATRA on Robinhood Chain. "TBA" until the token exists: anything that is not 0x + 40 hex reads as not launched. */
-const CA: string = "TBA";
+const CA: string = "0xc935511e6f2a82befa3aa2003db19dac7a32b35f";
 
 /**
  * True once the domain serves this site. While false, pages carry noindex and a production *.vercel.app host is served as is
